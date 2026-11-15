@@ -1,15 +1,14 @@
 {
-  "lastUpdated": "2026-11-01T07:28:31.891Z",
+  "lastUpdated": "2026-11-15T07:22:03.397Z",
   "lang": "es",
   "source": "https://api.tcgdex.net/v2",
-  "buildDurationMin": 60.9,
-  "totalSets": 156,
-  "totalCards": 15508,
-  "standardLegalCards": 3226,
-  "expandedLegalCards": 13959,
-  "errors": 2,
+  "buildDurationMin": 54.8,
+  "totalSets": 160,
+  "totalCards": 15927,
+  "standardLegalCards": 3398,
+  "expandedLegalCards": 14207,
+  "errors": 1,
   "errorDetails": [
-    "sv03-067: HTTP 503: Service Unavailable",
-    "sv10.5w-084: HTTP 503: Service Unavailable"
+    "swsh10-196: HTTP 503: Service Unavailable"
   ]
 }

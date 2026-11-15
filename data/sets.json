@@ -84,20 +84,6 @@
     }
   },
   {
-    "id": "exu",
-    "name": "EX Fuerzas Ocultas Unown",
-    "serie": {
-      "id": "ex",
-      "name": "ex"
-    },
-    "logo": null,
-    "symbol": null,
-    "cardCount": {
-      "official": 28,
-      "total": 28
-    }
-  },
-  {
     "id": "ex10",
     "name": "EX Fuerzas Ocultas",
     "serie": {
@@ -109,6 +95,20 @@
     "cardCount": {
       "official": 115,
       "total": 115
+    }
+  },
+  {
+    "id": "exu",
+    "name": "EX Fuerzas Ocultas Unown",
+    "serie": {
+      "id": "ex",
+      "name": "ex"
+    },
+    "logo": null,
+    "symbol": null,
+    "cardCount": {
+      "official": 28,
+      "total": 28
     }
   },
   {
@@ -126,20 +126,6 @@
     }
   },
   {
-    "id": "tk-ex-latio",
-    "name": "Kit de Entrenador EX (Latios)",
-    "serie": {
-      "id": "tk",
-      "name": "Kits de Entrenador"
-    },
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-ex-latio/symbol",
-    "cardCount": {
-      "official": 10,
-      "total": 10
-    }
-  },
-  {
     "id": "tk-ex-latia",
     "name": "Kit de Entrenador EX (Latias)",
     "serie": {
@@ -154,17 +140,17 @@
     }
   },
   {
-    "id": "tk-ex-p",
-    "name": "Kit de Entrenador EX (Plusle)",
+    "id": "tk-ex-latio",
+    "name": "Kit de Entrenador EX (Latios)",
     "serie": {
       "id": "tk",
       "name": "Kits de Entrenador"
     },
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-ex-p/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-ex-latio/symbol",
     "cardCount": {
-      "official": 12,
-      "total": 12
+      "official": 10,
+      "total": 10
     }
   },
   {
@@ -176,6 +162,20 @@
     },
     "logo": null,
     "symbol": null,
+    "cardCount": {
+      "official": 12,
+      "total": 12
+    }
+  },
+  {
+    "id": "tk-ex-p",
+    "name": "Kit de Entrenador EX (Plusle)",
+    "serie": {
+      "id": "tk",
+      "name": "Kits de Entrenador"
+    },
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-ex-p/symbol",
     "cardCount": {
       "official": 12,
       "total": 12
@@ -238,20 +238,6 @@
     }
   },
   {
-    "id": "tk-bw-z",
-    "name": "Kit de Entrenador XY (Pikachu Enmascarada)",
-    "serie": {
-      "id": "tk",
-      "name": "Kits de Entrenador"
-    },
-    "logo": null,
-    "symbol": null,
-    "cardCount": {
-      "official": 30,
-      "total": 30
-    }
-  },
-  {
     "id": "tk-bw-e",
     "name": "Kit de Entrenador BW (Excadrill)",
     "serie": {
@@ -266,14 +252,14 @@
     }
   },
   {
-    "id": "tk-xy-sy",
+    "id": "tk-bw-z",
     "name": "Kit de Entrenador XY (Pikachu Enmascarada)",
     "serie": {
       "id": "tk",
       "name": "Kits de Entrenador"
     },
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-sy/symbol",
+    "symbol": null,
     "cardCount": {
       "official": 30,
       "total": 30
@@ -288,6 +274,20 @@
     },
     "logo": null,
     "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-n/symbol",
+    "cardCount": {
+      "official": 30,
+      "total": 30
+    }
+  },
+  {
+    "id": "tk-xy-sy",
+    "name": "Kit de Entrenador XY (Pikachu Enmascarada)",
+    "serie": {
+      "id": "tk",
+      "name": "Kits de Entrenador"
+    },
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-sy/symbol",
     "cardCount": {
       "official": 30,
       "total": 30
@@ -350,20 +350,6 @@
     }
   },
   {
-    "id": "tk-xy-su",
-    "name": "Kit de Entrenador XY (Suicune)",
-    "serie": {
-      "id": "tk",
-      "name": "Kits de Entrenador"
-    },
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-su/symbol",
-    "cardCount": {
-      "official": 30,
-      "total": 30
-    }
-  },
-  {
     "id": "tk-xy-p",
     "name": "Kit de Entrenador XY (Pikachu Enmascarada)",
     "serie": {
@@ -378,14 +364,14 @@
     }
   },
   {
-    "id": "tk-sm-l",
-    "name": "Kit de Entrenador Sol y Luna (Lycanroc)",
+    "id": "tk-xy-su",
+    "name": "Kit de Entrenador XY (Suicune)",
     "serie": {
       "id": "tk",
       "name": "Kits de Entrenador"
     },
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-sm-l/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-su/symbol",
     "cardCount": {
       "official": 30,
       "total": 30
@@ -406,17 +392,17 @@
     }
   },
   {
-    "id": "dp1",
-    "name": "Diamante & Perla",
+    "id": "tk-sm-l",
+    "name": "Kit de Entrenador Sol y Luna (Lycanroc)",
     "serie": {
-      "id": "dp",
-      "name": "Diamante & Perla"
+      "id": "tk",
+      "name": "Kits de Entrenador"
     },
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/dp/dp1/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-sm-l/symbol",
     "cardCount": {
-      "official": 130,
-      "total": 130
+      "official": 30,
+      "total": 30
     }
   },
   {
@@ -431,6 +417,20 @@
     "cardCount": {
       "official": 56,
       "total": 56
+    }
+  },
+  {
+    "id": "dp1",
+    "name": "Diamante & Perla",
+    "serie": {
+      "id": "dp",
+      "name": "Diamante & Perla"
+    },
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/dp/dp1/symbol",
+    "cardCount": {
+      "official": 130,
+      "total": 130
     }
   },
   {
@@ -739,6 +739,48 @@
     "cardCount": {
       "official": 116,
       "total": 122
+    }
+  },
+  {
+    "id": "bw10",
+    "name": "Explosión Plasma",
+    "serie": {
+      "id": "bw",
+      "name": "Negro y Blanco"
+    },
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/bw/bw10/symbol",
+    "cardCount": {
+      "official": 101,
+      "total": 105
+    }
+  },
+  {
+    "id": "bw11",
+    "name": "Tesoros Legendarios",
+    "serie": {
+      "id": "bw",
+      "name": "Negro y Blanco"
+    },
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/bw/bw11/symbol",
+    "cardCount": {
+      "official": 113,
+      "total": 113
+    }
+  },
+  {
+    "id": "rc",
+    "name": "Colección Radiante",
+    "serie": {
+      "id": "bw",
+      "name": "Negro y Blanco"
+    },
+    "logo": null,
+    "symbol": null,
+    "cardCount": {
+      "official": 25,
+      "total": 25
     }
   },
   {
@@ -1246,20 +1288,6 @@
     }
   },
   {
-    "id": "sm115",
-    "name": "Destinos Ocultos",
-    "serie": {
-      "id": "sm",
-      "name": "Sol y Luna"
-    },
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/sm/sm115/symbol",
-    "cardCount": {
-      "official": 68,
-      "total": 68
-    }
-  },
-  {
     "id": "sma",
     "name": "Destinos Ocultos Tesoro Brillante",
     "serie": {
@@ -1271,6 +1299,20 @@
     "cardCount": {
       "official": 94,
       "total": 94
+    }
+  },
+  {
+    "id": "sm115",
+    "name": "Destinos Ocultos",
+    "serie": {
+      "id": "sm",
+      "name": "Sol y Luna"
+    },
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/sm/sm115/symbol",
+    "cardCount": {
+      "official": 68,
+      "total": 68
     }
   },
   {
@@ -1372,20 +1414,6 @@
     }
   },
   {
-    "id": "swsh4.5sv",
-    "name": "Destinos Brillantes Tesoro Brillante",
-    "serie": {
-      "id": "swsh",
-      "name": "Espada y Escudo"
-    },
-    "logo": null,
-    "symbol": null,
-    "cardCount": {
-      "official": 122,
-      "total": 122
-    }
-  },
-  {
     "id": "swsh4.5",
     "name": "Destinos Brillantes",
     "serie": {
@@ -1397,6 +1425,20 @@
     "cardCount": {
       "official": 72,
       "total": 73
+    }
+  },
+  {
+    "id": "swsh4.5sv",
+    "name": "Destinos Brillantes Tesoro Brillante",
+    "serie": {
+      "id": "swsh",
+      "name": "Espada y Escudo"
+    },
+    "logo": null,
+    "symbol": null,
+    "cardCount": {
+      "official": 122,
+      "total": 122
     }
   },
   {
@@ -1484,20 +1526,6 @@
     }
   },
   {
-    "id": "swsh9",
-    "name": "Astros Brillantes",
-    "serie": {
-      "id": "swsh",
-      "name": "Espada y Escudo"
-    },
-    "logo": "https://assets.tcgdex.net/es/swsh/swsh9/logo",
-    "symbol": "https://assets.tcgdex.net/univ/swsh/swsh9/symbol",
-    "cardCount": {
-      "official": 172,
-      "total": 186
-    }
-  },
-  {
     "id": "swsh9tg",
     "name": "Astros Brillantes Galería de Entrenador",
     "serie": {
@@ -1509,6 +1537,20 @@
     "cardCount": {
       "official": 30,
       "total": 30
+    }
+  },
+  {
+    "id": "swsh9",
+    "name": "Astros Brillantes",
+    "serie": {
+      "id": "swsh",
+      "name": "Espada y Escudo"
+    },
+    "logo": "https://assets.tcgdex.net/es/swsh/swsh9/logo",
+    "symbol": "https://assets.tcgdex.net/univ/swsh/swsh9/symbol",
+    "cardCount": {
+      "official": 172,
+      "total": 186
     }
   },
   {
@@ -1610,20 +1652,6 @@
     }
   },
   {
-    "id": "swsh12.5gg",
-    "name": "Cenit Supremo Galería de Galar",
-    "serie": {
-      "id": "swsh",
-      "name": "Espada y Escudo"
-    },
-    "logo": null,
-    "symbol": null,
-    "cardCount": {
-      "official": 70,
-      "total": 70
-    }
-  },
-  {
     "id": "swsh12.5",
     "name": "Cenit Supremo",
     "serie": {
@@ -1635,6 +1663,20 @@
     "cardCount": {
       "official": 159,
       "total": 160
+    }
+  },
+  {
+    "id": "swsh12.5gg",
+    "name": "Cenit Supremo Galería de Galar",
+    "serie": {
+      "id": "swsh",
+      "name": "Espada y Escudo"
+    },
+    "logo": null,
+    "symbol": null,
+    "cardCount": {
+      "official": 70,
+      "total": 70
     }
   },
   {
@@ -1652,20 +1694,6 @@
     }
   },
   {
-    "id": "sve",
-    "name": "Escarlata y Púrpura Energía",
-    "serie": {
-      "id": "sv",
-      "name": "Escarlata y Púrpura"
-    },
-    "logo": null,
-    "symbol": null,
-    "cardCount": {
-      "official": 24,
-      "total": 24
-    }
-  },
-  {
     "id": "sv01",
     "name": "Escarlata y Púrpura",
     "serie": {
@@ -1677,6 +1705,20 @@
     "cardCount": {
       "official": 198,
       "total": 258
+    }
+  },
+  {
+    "id": "sve",
+    "name": "Escarlata y Púrpura Energía",
+    "serie": {
+      "id": "sv",
+      "name": "Escarlata y Púrpura"
+    },
+    "logo": null,
+    "symbol": null,
+    "cardCount": {
+      "official": 24,
+      "total": 24
     }
   },
   {
@@ -1862,20 +1904,6 @@
     }
   },
   {
-    "id": "sv10.5w",
-    "name": "Llama Blanca",
-    "serie": {
-      "id": "sv",
-      "name": "Escarlata y Púrpura"
-    },
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/sv/sv10.5w/symbol",
-    "cardCount": {
-      "official": 86,
-      "total": 173
-    }
-  },
-  {
     "id": "sv10.5b",
     "name": "Fulgor Negro",
     "serie": {
@@ -1890,17 +1918,17 @@
     }
   },
   {
-    "id": "A1",
-    "name": "Genes Formidables",
+    "id": "sv10.5w",
+    "name": "Llama Blanca",
     "serie": {
-      "id": "tcgp",
-      "name": "Juego de Cartas Coleccionables Pokémon Pocket"
+      "id": "sv",
+      "name": "Escarlata y Púrpura"
     },
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tcgp/A1/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/sv/sv10.5w/symbol",
     "cardCount": {
-      "official": 226,
-      "total": 286
+      "official": 86,
+      "total": 173
     }
   },
   {
@@ -1915,6 +1943,20 @@
     "cardCount": {
       "official": 0,
       "total": 92
+    }
+  },
+  {
+    "id": "A1",
+    "name": "Genes Formidables",
+    "serie": {
+      "id": "tcgp",
+      "name": "Juego de Cartas Coleccionables Pokémon Pocket"
+    },
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/tcgp/A1/symbol",
+    "cardCount": {
+      "official": 226,
+      "total": 286
     }
   },
   {
@@ -2053,22 +2095,8 @@
     "logo": null,
     "symbol": null,
     "cardCount": {
-      "official": 8,
-      "total": 8
-    }
-  },
-  {
-    "id": "mep",
-    "name": "MEP Black Star Promos",
-    "serie": {
-      "id": "me",
-      "name": "Megaevolución"
-    },
-    "logo": null,
-    "symbol": null,
-    "cardCount": {
-      "official": 0,
-      "total": 88
+      "official": 16,
+      "total": 16
     }
   },
   {
@@ -2083,6 +2111,20 @@
     "cardCount": {
       "official": 132,
       "total": 188
+    }
+  },
+  {
+    "id": "mep",
+    "name": "MEP Black Star Promos",
+    "serie": {
+      "id": "me",
+      "name": "Megaevolución"
+    },
+    "logo": null,
+    "symbol": null,
+    "cardCount": {
+      "official": 0,
+      "total": 96
     }
   },
   {
@@ -2165,7 +2207,7 @@
     "logo": null,
     "symbol": null,
     "cardCount": {
-      "official": 0,
+      "official": 30,
       "total": 30
     }
   },
@@ -2180,7 +2222,21 @@
     "symbol": null,
     "cardCount": {
       "official": 128,
-      "total": 158
+      "total": 161
+    }
+  },
+  {
+    "id": "me06",
+    "name": "Dominio Delta",
+    "serie": {
+      "id": "me",
+      "name": "Megaevolución"
+    },
+    "logo": null,
+    "symbol": null,
+    "cardCount": {
+      "official": 103,
+      "total": 141
     }
   }
 ]

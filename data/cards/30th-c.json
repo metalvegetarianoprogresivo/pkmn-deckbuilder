@@ -8,7 +8,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -16,17 +16,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907940,
+          "tcgplayer": 714372
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907940,
+            "avg": 168.39,
+            "low": 130,
+            "trend": 155.47,
+            "avg1": 172.46,
+            "avg7": 154.35,
+            "avg30": 159.8,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 714372,
+              "lowPrice": 110.32,
+              "midPrice": 134.6,
+              "highPrice": 749.99,
+              "marketPrice": 111.26,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      6
     ],
     "hp": 120,
     "types": [
@@ -70,10 +111,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907940,
+        "avg": 168.39,
+        "low": 130,
+        "trend": 155.47,
+        "avg1": 172.46,
+        "avg7": 154.35,
+        "avg30": 159.8,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 714372,
+          "lowPrice": 110.32,
+          "midPrice": 134.6,
+          "highPrice": 749.99,
+          "marketPrice": 111.26,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -85,7 +153,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -93,17 +161,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907946,
+          "tcgplayer": 716156
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.043Z",
+            "unit": "EUR",
+            "idProduct": 907946,
+            "avg": 5.93,
+            "low": 4.2,
+            "trend": 6.19,
+            "avg1": 5.74,
+            "avg7": 6.01,
+            "avg30": 6.11,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716156,
+              "lowPrice": 1.93,
+              "midPrice": 4,
+              "highPrice": 99.99,
+              "marketPrice": 2.54,
+              "directLowPrice": 3.14
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      301
     ],
     "hp": 70,
     "types": [
@@ -131,10 +240,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.043Z",
+        "unit": "EUR",
+        "idProduct": 907946,
+        "avg": 5.93,
+        "low": 4.2,
+        "trend": 6.19,
+        "avg1": 5.74,
+        "avg7": 6.01,
+        "avg30": 6.11,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716156,
+          "lowPrice": 1.93,
+          "midPrice": 4,
+          "highPrice": 99.99,
+          "marketPrice": 2.54,
+          "directLowPrice": 3.14
+        }
+      }
     }
   },
   {
@@ -146,7 +282,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -154,17 +290,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907949,
+          "tcgplayer": 716157
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907949,
+            "avg": 9.58,
+            "low": 5.5,
+            "trend": 9.73,
+            "avg1": 9.08,
+            "avg7": 9.48,
+            "avg30": 9.39,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716157,
+              "lowPrice": 2.97,
+              "midPrice": 5.59,
+              "highPrice": 999.99,
+              "marketPrice": 3.63,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      376
     ],
     "hp": 100,
     "types": [
@@ -199,10 +376,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907949,
+        "avg": 9.58,
+        "low": 5.5,
+        "trend": 9.73,
+        "avg1": 9.08,
+        "avg7": 9.48,
+        "avg30": 9.39,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716157,
+          "lowPrice": 2.97,
+          "midPrice": 5.59,
+          "highPrice": 999.99,
+          "marketPrice": 3.63,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -214,7 +418,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -222,17 +426,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907958,
+          "tcgplayer": 716158
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.038Z",
+            "unit": "EUR",
+            "idProduct": 907958,
+            "avg": 7.46,
+            "low": 5.5,
+            "trend": 8.76,
+            "avg1": 9.51,
+            "avg7": 8.59,
+            "avg30": 8.19,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716158,
+              "lowPrice": 4,
+              "midPrice": 6,
+              "highPrice": 89.99,
+              "marketPrice": 4.91,
+              "directLowPrice": 4.79
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      649
     ],
     "hp": 170,
     "types": [
@@ -270,10 +515,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.038Z",
+        "unit": "EUR",
+        "idProduct": 907958,
+        "avg": 7.46,
+        "low": 5.5,
+        "trend": 8.76,
+        "avg1": 9.51,
+        "avg7": 8.59,
+        "avg30": 8.19,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716158,
+          "lowPrice": 4,
+          "midPrice": 6,
+          "highPrice": 89.99,
+          "marketPrice": 4.91,
+          "directLowPrice": 4.79
+        }
+      }
     }
   },
   {
@@ -285,7 +557,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -293,27 +565,91 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907941,
+          "tcgplayer": 716159
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.049Z",
+            "unit": "EUR",
+            "idProduct": 907941,
+            "avg": 8.82,
+            "low": 5.5,
+            "trend": 8.49,
+            "avg1": 8.15,
+            "avg7": 8.17,
+            "avg30": 8.72,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716159,
+              "lowPrice": 3.25,
+              "midPrice": 5,
+              "highPrice": 100,
+              "marketPrice": 3.7,
+              "directLowPrice": null
+            }
+          }
+        }
       }
     ],
-    "trainerType": "Partidario",
     "legal": {
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-10-16T19:58:43+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.049Z",
+        "unit": "EUR",
+        "idProduct": 907941,
+        "avg": 8.82,
+        "low": 5.5,
+        "trend": 8.49,
+        "avg1": 8.15,
+        "avg7": 8.17,
+        "avg30": 8.72,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716159,
+          "lowPrice": 3.25,
+          "midPrice": 5,
+          "highPrice": 100,
+          "marketPrice": 3.7,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -325,7 +661,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -333,17 +669,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907947,
+          "tcgplayer": 716160
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907947,
+            "avg": 15.69,
+            "low": 8,
+            "trend": 12.57,
+            "avg1": 12.05,
+            "avg7": 12.54,
+            "avg30": 13.81,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716160,
+              "lowPrice": 5.99,
+              "midPrice": 10.32,
+              "highPrice": 999.99,
+              "marketPrice": 6.57,
+              "directLowPrice": 8.34
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      248
     ],
     "hp": 120,
     "types": [
@@ -398,10 +775,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907947,
+        "avg": 15.69,
+        "low": 8,
+        "trend": 12.57,
+        "avg1": 12.05,
+        "avg7": 12.54,
+        "avg30": 13.81,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716160,
+          "lowPrice": 5.99,
+          "midPrice": 10.32,
+          "highPrice": 999.99,
+          "marketPrice": 6.57,
+          "directLowPrice": 8.34
+        }
+      }
     }
   },
   {
@@ -413,7 +817,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -421,17 +825,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907943,
+          "tcgplayer": 716161
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907943,
+            "avg": 7.27,
+            "low": 3.95,
+            "trend": 6.36,
+            "avg1": 6.3,
+            "avg7": 6.52,
+            "avg30": 6.83,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716161,
+              "lowPrice": 1.82,
+              "midPrice": 3.82,
+              "highPrice": 500,
+              "marketPrice": 2.88,
+              "directLowPrice": 3.02
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      215
     ],
     "hp": 60,
     "types": [
@@ -468,10 +913,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907943,
+        "avg": 7.27,
+        "low": 3.95,
+        "trend": 6.36,
+        "avg1": 6.3,
+        "avg7": 6.52,
+        "avg30": 6.83,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716161,
+          "lowPrice": 1.82,
+          "midPrice": 3.82,
+          "highPrice": 500,
+          "marketPrice": 2.88,
+          "directLowPrice": 3.02
+        }
+      }
     }
   },
   {
@@ -483,7 +955,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -491,17 +963,59 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907963,
+          "tcgplayer": 714373
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.043Z",
+            "unit": "EUR",
+            "idProduct": 907963,
+            "avg": 31.85,
+            "low": 24,
+            "trend": 30.49,
+            "avg1": 29.24,
+            "avg7": 30.09,
+            "avg30": 30.61,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 714373,
+              "lowPrice": 18.35,
+              "midPrice": 24.97,
+              "highPrice": 249.99,
+              "marketPrice": 20.37,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      25,
+      644
     ],
     "hp": 240,
     "types": [
@@ -548,10 +1062,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.043Z",
+        "unit": "EUR",
+        "idProduct": 907963,
+        "avg": 31.85,
+        "low": 24,
+        "trend": 30.49,
+        "avg1": 29.24,
+        "avg7": 30.09,
+        "avg30": 30.61,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 714373,
+          "lowPrice": 18.35,
+          "midPrice": 24.97,
+          "highPrice": 249.99,
+          "marketPrice": 20.37,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -563,7 +1104,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -571,17 +1112,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907960,
+          "tcgplayer": 716162
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907960,
+            "avg": 9.1,
+            "low": 7,
+            "trend": 11.13,
+            "avg1": 10.3,
+            "avg7": 10.34,
+            "avg30": 10.03,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716162,
+              "lowPrice": 5.42,
+              "midPrice": 9.33,
+              "highPrice": 100,
+              "marketPrice": 7.12,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      658
     ],
     "hp": 170,
     "types": [
@@ -600,10 +1182,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907960,
+        "avg": 9.1,
+        "low": 7,
+        "trend": 11.13,
+        "avg1": 10.3,
+        "avg7": 10.34,
+        "avg30": 10.03,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716162,
+          "lowPrice": 5.42,
+          "midPrice": 9.33,
+          "highPrice": 100,
+          "marketPrice": 7.12,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -615,7 +1224,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -623,17 +1232,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907951,
+          "tcgplayer": 716163
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.043Z",
+            "unit": "EUR",
+            "idProduct": 907951,
+            "avg": 6.7,
+            "low": 4.25,
+            "trend": 6.28,
+            "avg1": 6.59,
+            "avg7": 6.11,
+            "avg30": 6.5,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716163,
+              "lowPrice": 2,
+              "midPrice": 4,
+              "highPrice": 219.99,
+              "marketPrice": 2.57,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      480
     ],
     "hp": 70,
     "types": [
@@ -661,10 +1311,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.043Z",
+        "unit": "EUR",
+        "idProduct": 907951,
+        "avg": 6.7,
+        "low": 4.25,
+        "trend": 6.28,
+        "avg1": 6.59,
+        "avg7": 6.11,
+        "avg30": 6.5,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716163,
+          "lowPrice": 2,
+          "midPrice": 4,
+          "highPrice": 219.99,
+          "marketPrice": 2.57,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -676,7 +1353,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -684,17 +1361,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907952,
+          "tcgplayer": 716191
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.043Z",
+            "unit": "EUR",
+            "idProduct": 907952,
+            "avg": 7.79,
+            "low": 4.4,
+            "trend": 6.64,
+            "avg1": 6.34,
+            "avg7": 6.69,
+            "avg30": 7.13,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716191,
+              "lowPrice": 2,
+              "midPrice": 4.45,
+              "highPrice": 225,
+              "marketPrice": 3.12,
+              "directLowPrice": 2.65
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      169
     ],
     "hp": 80,
     "types": [
@@ -729,10 +1447,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.043Z",
+        "unit": "EUR",
+        "idProduct": 907952,
+        "avg": 7.79,
+        "low": 4.4,
+        "trend": 6.64,
+        "avg1": 6.34,
+        "avg7": 6.69,
+        "avg30": 7.13,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716191,
+          "lowPrice": 2,
+          "midPrice": 4.45,
+          "highPrice": 225,
+          "marketPrice": 3.12,
+          "directLowPrice": 2.65
+        }
+      }
     }
   },
   {
@@ -744,7 +1489,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -752,17 +1497,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907965,
+          "tcgplayer": 716192
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907965,
+            "avg": 12.79,
+            "low": 9.95,
+            "trend": 13.55,
+            "avg1": 13.67,
+            "avg7": 13.3,
+            "avg30": 13.15,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716192,
+              "lowPrice": 5,
+              "midPrice": 9,
+              "highPrice": 499.99,
+              "marketPrice": 7.02,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      243
     ],
     "hp": 110,
     "types": [
@@ -792,10 +1578,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907965,
+        "avg": 12.79,
+        "low": 9.95,
+        "trend": 13.55,
+        "avg1": 13.67,
+        "avg7": 13.3,
+        "avg30": 13.15,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716192,
+          "lowPrice": 5,
+          "midPrice": 9,
+          "highPrice": 499.99,
+          "marketPrice": 7.02,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -807,7 +1620,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -815,17 +1628,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907962,
+          "tcgplayer": 716193
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.043Z",
+            "unit": "EUR",
+            "idProduct": 907962,
+            "avg": 5.5,
+            "low": 3.45,
+            "trend": 5.64,
+            "avg1": 5.45,
+            "avg7": 5.5,
+            "avg30": 5.75,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716193,
+              "lowPrice": 1.35,
+              "midPrice": 3.32,
+              "highPrice": 150,
+              "marketPrice": 2.33,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      794
     ],
     "hp": 190,
     "types": [
@@ -874,10 +1728,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.043Z",
+        "unit": "EUR",
+        "idProduct": 907962,
+        "avg": 5.5,
+        "low": 3.45,
+        "trend": 5.64,
+        "avg1": 5.45,
+        "avg7": 5.5,
+        "avg30": 5.75,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716193,
+          "lowPrice": 1.35,
+          "midPrice": 3.32,
+          "highPrice": 150,
+          "marketPrice": 2.33,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -889,7 +1770,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -897,17 +1778,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907939,
+          "tcgplayer": 716194
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.043Z",
+            "unit": "EUR",
+            "idProduct": 907939,
+            "avg": 25.66,
+            "low": 18.99,
+            "trend": 21.95,
+            "avg1": 22.15,
+            "avg7": 22.48,
+            "avg30": 23.6,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716194,
+              "lowPrice": 12,
+              "midPrice": 15.47,
+              "highPrice": 499.99,
+              "marketPrice": 12.81,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      25
     ],
     "hp": 40,
     "types": [
@@ -943,10 +1865,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.043Z",
+        "unit": "EUR",
+        "idProduct": 907939,
+        "avg": 25.66,
+        "low": 18.99,
+        "trend": 21.95,
+        "avg1": 22.15,
+        "avg7": 22.48,
+        "avg30": 23.6,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716194,
+          "lowPrice": 12,
+          "midPrice": 15.47,
+          "highPrice": 499.99,
+          "marketPrice": 12.81,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -958,7 +1907,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -966,17 +1915,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907942,
+          "tcgplayer": 716195
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.043Z",
+            "unit": "EUR",
+            "idProduct": 907942,
+            "avg": 11.43,
+            "low": 6.49,
+            "trend": 10.14,
+            "avg1": 9.15,
+            "avg7": 9.83,
+            "avg30": 10.62,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716195,
+              "lowPrice": 5.05,
+              "midPrice": 7.94,
+              "highPrice": 90.99,
+              "marketPrice": 6.41,
+              "directLowPrice": 9.08
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      39
     ],
     "hp": 50,
     "types": [
@@ -1018,10 +2008,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.043Z",
+        "unit": "EUR",
+        "idProduct": 907942,
+        "avg": 11.43,
+        "low": 6.49,
+        "trend": 10.14,
+        "avg1": 9.15,
+        "avg7": 9.83,
+        "avg30": 10.62,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716195,
+          "lowPrice": 5.05,
+          "midPrice": 7.94,
+          "highPrice": 90.99,
+          "marketPrice": 6.41,
+          "directLowPrice": 9.08
+        }
+      }
     }
   },
   {
@@ -1033,7 +2050,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -1041,17 +2058,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907957,
+          "tcgplayer": 716196
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907957,
+            "avg": 25.81,
+            "low": 22.5,
+            "trend": 30.42,
+            "avg1": 29.12,
+            "avg7": 28.36,
+            "avg30": 25.72,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716196,
+              "lowPrice": 13.99,
+              "midPrice": 20.08,
+              "highPrice": 699.99,
+              "marketPrice": 16.02,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      384
     ],
     "hp": 170,
     "types": [
@@ -1088,10 +2146,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907957,
+        "avg": 25.81,
+        "low": 22.5,
+        "trend": 30.42,
+        "avg1": 29.12,
+        "avg7": 28.36,
+        "avg30": 25.72,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716196,
+          "lowPrice": 13.99,
+          "midPrice": 20.08,
+          "highPrice": 699.99,
+          "marketPrice": 16.02,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -1103,7 +2188,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -1111,17 +2196,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907961,
+          "tcgplayer": 716197
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.043Z",
+            "unit": "EUR",
+            "idProduct": 907961,
+            "avg": 7.58,
+            "low": 7,
+            "trend": 8.71,
+            "avg1": 9.13,
+            "avg7": 8.48,
+            "avg30": 8.03,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716197,
+              "lowPrice": 4,
+              "midPrice": 6.97,
+              "highPrice": 186.99,
+              "marketPrice": 5.12,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      791
     ],
     "hp": 250,
     "types": [
@@ -1172,10 +2298,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.043Z",
+        "unit": "EUR",
+        "idProduct": 907961,
+        "avg": 7.58,
+        "low": 7,
+        "trend": 8.71,
+        "avg1": 9.13,
+        "avg7": 8.48,
+        "avg30": 8.03,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716197,
+          "lowPrice": 4,
+          "midPrice": 6.97,
+          "highPrice": 186.99,
+          "marketPrice": 5.12,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -1187,7 +2340,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -1195,17 +2348,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907953,
+          "tcgplayer": 716198
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.049Z",
+            "unit": "EUR",
+            "idProduct": 907953,
+            "avg": 55.06,
+            "low": 34,
+            "trend": 49.52,
+            "avg1": 45.98,
+            "avg7": 48.08,
+            "avg30": 51.13,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716198,
+              "lowPrice": 34.99,
+              "midPrice": 50,
+              "highPrice": 1999.99,
+              "marketPrice": 37.43,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      94
     ],
     "hp": 130,
     "types": [
@@ -1246,22 +2440,49 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.049Z",
+        "unit": "EUR",
+        "idProduct": 907953,
+        "avg": 55.06,
+        "low": 34,
+        "trend": 49.52,
+        "avg1": 45.98,
+        "avg7": 48.08,
+        "avg30": 51.13,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716198,
+          "lowPrice": 34.99,
+          "midPrice": 50,
+          "highPrice": 1999.99,
+          "marketPrice": 37.43,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
     "category": "Pokémon",
     "id": "30th-c-019",
-    "illustrator": "Shinji Higuchi + Noriko Takaya 樋口 真嗣 + 高屋 法子",
+    "illustrator": "Shinji Higuchi + Noriko Takaya",
     "localId": "019",
     "name": "Darkrai & Cresselia LEYENDA",
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -1269,20 +2490,63 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907954,
+          "tcgplayer": 716199
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907954,
+            "avg": 18.14,
+            "low": 14,
+            "trend": 18.46,
+            "avg1": 17.29,
+            "avg7": 18.01,
+            "avg30": 17.93,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716199,
+              "lowPrice": 12.4,
+              "midPrice": 17.5,
+              "highPrice": 349.99,
+              "marketPrice": 13.04,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      491,
+      488
     ],
     "hp": 150,
     "types": [
+      "Oscura",
       "Psíquico"
     ],
     "stage": "Básico",
@@ -1292,22 +2556,49 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-10-16T19:58:43+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907954,
+        "avg": 18.14,
+        "low": 14,
+        "trend": 18.46,
+        "avg1": 17.29,
+        "avg7": 18.01,
+        "avg30": 17.93,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716199,
+          "lowPrice": 12.4,
+          "midPrice": 17.5,
+          "highPrice": 349.99,
+          "marketPrice": 13.04,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
     "category": "Pokémon",
     "id": "30th-c-020",
-    "illustrator": "Shinji Higuchi",
+    "illustrator": "Shinji Higuchi + Noriko Takaya",
     "localId": "020",
     "name": "Darkrai & Cresselia LEYENDA",
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -1315,20 +2606,63 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907955,
+          "tcgplayer": 716200
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907955,
+            "avg": 16.67,
+            "low": 10,
+            "trend": 17.62,
+            "avg1": 16.02,
+            "avg7": 17.27,
+            "avg30": 17.33,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716200,
+              "lowPrice": 13,
+              "midPrice": 15.95,
+              "highPrice": 199.99,
+              "marketPrice": 13.79,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      491,
+      488
     ],
     "hp": 150,
     "types": [
+      "Oscura",
       "Psíquico"
     ],
     "stage": "Básico",
@@ -1355,7 +2689,12 @@
     ],
     "weaknesses": [
       {
-        "type": "Psíquico"
+        "type": "Lucha",
+        "value": "x2"
+      },
+      {
+        "type": "Psíquico",
+        "value": "x2"
       }
     ],
     "retreat": 2,
@@ -1363,10 +2702,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-10-16T19:58:43+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907955,
+        "avg": 16.67,
+        "low": 10,
+        "trend": 17.62,
+        "avg1": 16.02,
+        "avg7": 17.27,
+        "avg30": 17.33,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716200,
+          "lowPrice": 13,
+          "midPrice": 15.95,
+          "highPrice": 199.99,
+          "marketPrice": 13.79,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -1378,7 +2744,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -1386,16 +2752,54 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907956,
+          "tcgplayer": 716202
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907956,
+            "avg": 12.17,
+            "low": 9.9,
+            "trend": 13.25,
+            "avg1": 12.54,
+            "avg7": 12.74,
+            "avg30": 12.67,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716202,
+              "lowPrice": 7.99,
+              "midPrice": 12.17,
+              "highPrice": 449.99,
+              "marketPrice": 9.95,
+              "directLowPrice": null
+            }
+          }
+        }
       }
     ],
     "trainerType": "Partidario",
@@ -1403,10 +2807,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-10-16T19:58:43+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907956,
+        "avg": 12.17,
+        "low": 9.9,
+        "trend": 13.25,
+        "avg1": 12.54,
+        "avg7": 12.74,
+        "avg30": 12.67,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716202,
+          "lowPrice": 7.99,
+          "midPrice": 12.17,
+          "highPrice": 449.99,
+          "marketPrice": 9.95,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -1418,7 +2849,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -1426,17 +2857,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907950,
+          "tcgplayer": 716203
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907950,
+            "avg": 12.48,
+            "low": 9,
+            "trend": 12.55,
+            "avg1": 13.08,
+            "avg7": 12.8,
+            "avg30": 12.48,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716203,
+              "lowPrice": 7,
+              "midPrice": 9.47,
+              "highPrice": 95,
+              "marketPrice": 8.05,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      484
     ],
     "hp": 120,
     "types": [
@@ -1466,10 +2938,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907950,
+        "avg": 12.48,
+        "low": 9,
+        "trend": 12.55,
+        "avg1": 13.08,
+        "avg7": 12.8,
+        "avg30": 12.48,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716203,
+          "lowPrice": 7,
+          "midPrice": 9.47,
+          "highPrice": 95,
+          "marketPrice": 8.05,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -1481,7 +2980,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -1489,17 +2988,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907959,
+          "tcgplayer": 716204
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907959,
+            "avg": 12.46,
+            "low": 2,
+            "trend": 13.22,
+            "avg1": 13.76,
+            "avg7": 13.08,
+            "avg30": 12.69,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716204,
+              "lowPrice": 7,
+              "midPrice": 10.57,
+              "highPrice": 499.99,
+              "marketPrice": 8.42,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      282
     ],
     "hp": 210,
     "types": [
@@ -1536,10 +3076,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907959,
+        "avg": 12.46,
+        "low": 2,
+        "trend": 13.22,
+        "avg1": 13.76,
+        "avg7": 13.08,
+        "avg30": 12.69,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716204,
+          "lowPrice": 7,
+          "midPrice": 10.57,
+          "highPrice": 499.99,
+          "marketPrice": 8.42,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -1551,7 +3118,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -1559,17 +3126,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907944,
+          "tcgplayer": 716205
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907944,
+            "avg": 31.61,
+            "low": 23,
+            "trend": 28.08,
+            "avg1": 26.35,
+            "avg7": 27.98,
+            "avg30": 29.23,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716205,
+              "lowPrice": 13.77,
+              "midPrice": 19.99,
+              "highPrice": 199.99,
+              "marketPrice": 14.77,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      251
     ],
     "hp": 50,
     "types": [
@@ -1605,10 +3213,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907944,
+        "avg": 31.61,
+        "low": 23,
+        "trend": 28.08,
+        "avg1": 26.35,
+        "avg7": 27.98,
+        "avg30": 29.23,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716205,
+          "lowPrice": 13.77,
+          "midPrice": 19.99,
+          "highPrice": 199.99,
+          "marketPrice": 14.77,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -1620,7 +3255,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -1628,24 +3263,65 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907948,
+          "tcgplayer": 716206
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.049Z",
+            "unit": "EUR",
+            "idProduct": 907948,
+            "avg": 12.01,
+            "low": 10,
+            "trend": 12.34,
+            "avg1": 12.76,
+            "avg7": 12.06,
+            "avg30": 12.24,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716206,
+              "lowPrice": 6.5,
+              "midPrice": 10.28,
+              "highPrice": 599.99,
+              "marketPrice": 7.75,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      212
     ],
     "hp": 120,
     "types": [
       "Metálica"
     ],
     "stage": "Básico",
-    "suffix": "EX",
+    "suffix": "ex",
     "attacks": [
       {
         "cost": [
@@ -1684,10 +3360,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-30T09:39:02+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.049Z",
+        "unit": "EUR",
+        "idProduct": 907948,
+        "avg": 12.01,
+        "low": 10,
+        "trend": 12.34,
+        "avg1": 12.76,
+        "avg7": 12.06,
+        "avg30": 12.24,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716206,
+          "lowPrice": 6.5,
+          "midPrice": 10.28,
+          "highPrice": 599.99,
+          "marketPrice": 7.75,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -1699,7 +3402,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -1707,17 +3410,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907966,
+          "tcgplayer": 716207
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.043Z",
+            "unit": "EUR",
+            "idProduct": 907966,
+            "avg": 22.35,
+            "low": 19.49,
+            "trend": 24.3,
+            "avg1": 23.86,
+            "avg7": 23.9,
+            "avg30": 23.23,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716207,
+              "lowPrice": 15.37,
+              "midPrice": 19,
+              "highPrice": 349.99,
+              "marketPrice": 16.39,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      151
     ],
     "hp": 310,
     "types": [
@@ -1760,10 +3504,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.043Z",
+        "unit": "EUR",
+        "idProduct": 907966,
+        "avg": 22.35,
+        "low": 19.49,
+        "trend": 24.3,
+        "avg1": 23.86,
+        "avg7": 23.9,
+        "avg30": 23.23,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716207,
+          "lowPrice": 15.37,
+          "midPrice": 19,
+          "highPrice": 349.99,
+          "marketPrice": 16.39,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -1775,7 +3546,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -1783,17 +3554,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907967,
+          "tcgplayer": 716208
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907967,
+            "avg": 10.07,
+            "low": 8.89,
+            "trend": 12.01,
+            "avg1": 10.86,
+            "avg7": 11.6,
+            "avg30": 11.21,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716208,
+              "lowPrice": 6.85,
+              "midPrice": 9.5,
+              "highPrice": 99.99,
+              "marketPrice": 7.41,
+              "directLowPrice": 8
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      493
     ],
     "hp": 280,
     "types": [
@@ -1830,10 +3642,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907967,
+        "avg": 10.07,
+        "low": 8.89,
+        "trend": 12.01,
+        "avg1": 10.86,
+        "avg7": 11.6,
+        "avg30": 11.21,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716208,
+          "lowPrice": 6.85,
+          "midPrice": 9.5,
+          "highPrice": 99.99,
+          "marketPrice": 7.41,
+          "directLowPrice": 8
+        }
+      }
     }
   },
   {
@@ -1845,7 +3684,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -1853,17 +3692,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907964,
+          "tcgplayer": 716209
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907964,
+            "avg": 8.5,
+            "low": 5.95,
+            "trend": 9.57,
+            "avg1": 10.15,
+            "avg7": 9.4,
+            "avg30": 9.13,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716209,
+              "lowPrice": 2.99,
+              "midPrice": 5.99,
+              "highPrice": 99.99,
+              "marketPrice": 4.67,
+              "directLowPrice": 4.3
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      888
     ],
     "hp": 220,
     "types": [
@@ -1907,10 +3787,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907964,
+        "avg": 8.5,
+        "low": 5.95,
+        "trend": 9.57,
+        "avg1": 10.15,
+        "avg7": 9.4,
+        "avg30": 9.13,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716209,
+          "lowPrice": 2.99,
+          "midPrice": 5.99,
+          "highPrice": 99.99,
+          "marketPrice": 4.67,
+          "directLowPrice": 4.3
+        }
+      }
     }
   },
   {
@@ -1922,7 +3829,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -1930,17 +3837,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907945,
+          "tcgplayer": 714386
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907945,
+            "avg": 203.92,
+            "low": 122,
+            "trend": 189.54,
+            "avg1": 196.92,
+            "avg7": 184.07,
+            "avg30": 184.54,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 714386,
+              "lowPrice": 118.98,
+              "midPrice": 150.18,
+              "highPrice": 2999.99,
+              "marketPrice": 118.93,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      249
     ],
     "hp": 80,
     "types": [
@@ -1980,10 +3928,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907945,
+        "avg": 203.92,
+        "low": 122,
+        "trend": 189.54,
+        "avg1": 196.92,
+        "avg7": 184.07,
+        "avg30": 184.54,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 714386,
+          "lowPrice": 118.98,
+          "midPrice": 150.18,
+          "highPrice": 2999.99,
+          "marketPrice": 118.93,
+          "directLowPrice": null
+        }
+      }
     }
   },
   {
@@ -1995,7 +3970,7 @@
     "rarity": "Ninguno",
     "set": {
       "cardCount": {
-        "official": 0,
+        "official": 30,
         "total": 30
       },
       "id": "30th-c",
@@ -2003,17 +3978,58 @@
     },
     "variants": {
       "firstEdition": false,
-      "holo": false,
-      "normal": true,
+      "holo": true,
+      "normal": false,
       "reverse": false,
       "wPromo": false
     },
     "variants_detailed": [
       {
-        "type": "normal",
+        "type": "holo",
         "size": "estándar",
-        "variantId": "generated"
+        "stamp": [
+          "30th-anniversary"
+        ],
+        "thirdParty": {
+          "cardmarket": 907968,
+          "tcgplayer": 716210
+        },
+        "variantId": "1jz5lzkp5cg8gmrsxmftf0fur0t08j",
+        "pricing": {
+          "cardmarket": {
+            "updated": "2026-11-14T22:16:19.034Z",
+            "unit": "EUR",
+            "idProduct": 907968,
+            "avg": 83.32,
+            "low": 64,
+            "trend": 80.27,
+            "avg1": 87.13,
+            "avg7": 82.46,
+            "avg30": 79.2,
+            "avg-holo": null,
+            "low-holo": null,
+            "trend-holo": 0,
+            "avg1-holo": null,
+            "avg7-holo": null,
+            "avg30-holo": null
+          },
+          "tcgplayer": {
+            "unit": "USD",
+            "updated": "2026-11-14T22:16:35.366Z",
+            "holofoil": {
+              "productId": 716210,
+              "lowPrice": 58.99,
+              "midPrice": 73.08,
+              "highPrice": 1999.99,
+              "marketPrice": 62.83,
+              "directLowPrice": null
+            }
+          }
+        }
       }
+    ],
+    "dexId": [
+      129
     ],
     "hp": 30,
     "types": [
@@ -2041,10 +4057,37 @@
       "standard": false,
       "expanded": true
     },
-    "updated": "2026-09-17T00:45:22+02:00",
+    "updated": "2026-09-22T10:07:07+01:00",
     "pricing": {
-      "cardmarket": null,
-      "tcgplayer": null
+      "cardmarket": {
+        "updated": "2026-11-14T22:16:19.034Z",
+        "unit": "EUR",
+        "idProduct": 907968,
+        "avg": 83.32,
+        "low": 64,
+        "trend": 80.27,
+        "avg1": 87.13,
+        "avg7": 82.46,
+        "avg30": 79.2,
+        "avg-holo": null,
+        "low-holo": null,
+        "trend-holo": 0,
+        "avg1-holo": null,
+        "avg7-holo": null,
+        "avg30-holo": null
+      },
+      "tcgplayer": {
+        "unit": "USD",
+        "updated": "2026-11-14T22:16:35.366Z",
+        "holofoil": {
+          "productId": 716210,
+          "lowPrice": 58.99,
+          "midPrice": 73.08,
+          "highPrice": 1999.99,
+          "marketPrice": 62.83,
+          "directLowPrice": null
+        }
+      }
     }
   }
 ]
