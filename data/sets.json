@@ -182,20 +182,6 @@
     }
   },
   {
-    "id": "tk-dp-m",
-    "name": "Kit de Entrenador Diamante & Perla (Manaphy)",
-    "serie": {
-      "id": "tk",
-      "name": "Kits de Entrenador"
-    },
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-dp-m/symbol",
-    "cardCount": {
-      "official": 12,
-      "total": 12
-    }
-  },
-  {
     "id": "tk-dp-l",
     "name": "Kit de Entrenador Diamante & Perla (Lucario)",
     "serie": {
@@ -207,6 +193,20 @@
     "cardCount": {
       "official": 11,
       "total": 11
+    }
+  },
+  {
+    "id": "tk-dp-m",
+    "name": "Kit de Entrenador Diamante & Perla (Manaphy)",
+    "serie": {
+      "id": "tk",
+      "name": "Kits de Entrenador"
+    },
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-dp-m/symbol",
+    "cardCount": {
+      "official": 12,
+      "total": 12
     }
   },
   {
@@ -238,8 +238,8 @@
     }
   },
   {
-    "id": "tk-bw-e",
-    "name": "Kit de Entrenador BW (Excadrill)",
+    "id": "tk-bw-z",
+    "name": "Kit de Entrenador XY (Pikachu Enmascarada)",
     "serie": {
       "id": "tk",
       "name": "Kits de Entrenador"
@@ -252,8 +252,8 @@
     }
   },
   {
-    "id": "tk-bw-z",
-    "name": "Kit de Entrenador XY (Pikachu Enmascarada)",
+    "id": "tk-bw-e",
+    "name": "Kit de Entrenador BW (Excadrill)",
     "serie": {
       "id": "tk",
       "name": "Kits de Entrenador"
@@ -294,20 +294,6 @@
     }
   },
   {
-    "id": "tk-xy-w",
-    "name": "Kit de Entrenador XY (Wigglytuff)",
-    "serie": {
-      "id": "tk",
-      "name": "Kits de Entrenador"
-    },
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-w/symbol",
-    "cardCount": {
-      "official": 30,
-      "total": 30
-    }
-  },
-  {
     "id": "tk-xy-b",
     "name": "Kit de Entrenador XY (Bisharp)",
     "serie": {
@@ -322,14 +308,14 @@
     }
   },
   {
-    "id": "tk-xy-latia",
-    "name": "Kit de Entrenador XY (Latias)",
+    "id": "tk-xy-w",
+    "name": "Kit de Entrenador XY (Wigglytuff)",
     "serie": {
       "id": "tk",
       "name": "Kits de Entrenador"
     },
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-latia/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-w/symbol",
     "cardCount": {
       "official": 30,
       "total": 30
@@ -350,14 +336,14 @@
     }
   },
   {
-    "id": "tk-xy-p",
-    "name": "Kit de Entrenador XY (Pikachu Enmascarada)",
+    "id": "tk-xy-latia",
+    "name": "Kit de Entrenador XY (Latias)",
     "serie": {
       "id": "tk",
       "name": "Kits de Entrenador"
     },
     "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-p/symbol",
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-latia/symbol",
     "cardCount": {
       "official": 30,
       "total": 30
@@ -372,6 +358,20 @@
     },
     "logo": null,
     "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-su/symbol",
+    "cardCount": {
+      "official": 30,
+      "total": 30
+    }
+  },
+  {
+    "id": "tk-xy-p",
+    "name": "Kit de Entrenador XY (Pikachu Enmascarada)",
+    "serie": {
+      "id": "tk",
+      "name": "Kits de Entrenador"
+    },
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/tk/tk-xy-p/symbol",
     "cardCount": {
       "official": 30,
       "total": 30
@@ -406,20 +406,6 @@
     }
   },
   {
-    "id": "dpp",
-    "name": "DP Black Star Promos",
-    "serie": {
-      "id": "dp",
-      "name": "Diamante & Perla"
-    },
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol",
-    "cardCount": {
-      "official": 56,
-      "total": 56
-    }
-  },
-  {
     "id": "dp1",
     "name": "Diamante & Perla",
     "serie": {
@@ -431,6 +417,20 @@
     "cardCount": {
       "official": 130,
       "total": 130
+    }
+  },
+  {
+    "id": "dpp",
+    "name": "DP Black Star Promos",
+    "serie": {
+      "id": "dp",
+      "name": "Diamante & Perla"
+    },
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/dp/dpp/symbol",
+    "cardCount": {
+      "official": 56,
+      "total": 56
     }
   },
   {
@@ -756,20 +756,6 @@
     }
   },
   {
-    "id": "bw11",
-    "name": "Tesoros Legendarios",
-    "serie": {
-      "id": "bw",
-      "name": "Negro y Blanco"
-    },
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/bw/bw11/symbol",
-    "cardCount": {
-      "official": 113,
-      "total": 113
-    }
-  },
-  {
     "id": "rc",
     "name": "Colección Radiante",
     "serie": {
@@ -781,6 +767,20 @@
     "cardCount": {
       "official": 25,
       "total": 25
+    }
+  },
+  {
+    "id": "bw11",
+    "name": "Tesoros Legendarios",
+    "serie": {
+      "id": "bw",
+      "name": "Negro y Blanco"
+    },
+    "logo": null,
+    "symbol": "https://assets.tcgdex.net/univ/bw/bw11/symbol",
+    "cardCount": {
+      "official": 113,
+      "total": 113
     }
   },
   {
@@ -882,20 +882,6 @@
     }
   },
   {
-    "id": "xya",
-    "name": "Cartas alternativas",
-    "serie": {
-      "id": "xy",
-      "name": "XY"
-    },
-    "logo": null,
-    "symbol": null,
-    "cardCount": {
-      "official": 6,
-      "total": 6
-    }
-  },
-  {
     "id": "xy1",
     "name": "XY",
     "serie": {
@@ -907,6 +893,20 @@
     "cardCount": {
       "official": 146,
       "total": 146
+    }
+  },
+  {
+    "id": "xya",
+    "name": "Cartas alternativas",
+    "serie": {
+      "id": "xy",
+      "name": "XY"
+    },
+    "logo": null,
+    "symbol": null,
+    "cardCount": {
+      "official": 6,
+      "total": 6
     }
   },
   {
@@ -1032,7 +1032,7 @@
     "symbol": "https://assets.tcgdex.net/univ/xy/g1/symbol",
     "cardCount": {
       "official": 83,
-      "total": 83
+      "total": 86
     }
   },
   {
@@ -1484,20 +1484,6 @@
     }
   },
   {
-    "id": "cel25",
-    "name": "Celebraciones",
-    "serie": {
-      "id": "swsh",
-      "name": "Espada y Escudo"
-    },
-    "logo": "https://assets.tcgdex.net/es/swsh/cel25/logo",
-    "symbol": "https://assets.tcgdex.net/univ/swsh/cel25/symbol",
-    "cardCount": {
-      "official": 25,
-      "total": 25
-    }
-  },
-  {
     "id": "cel25cc",
     "name": "Celebraciones Colección Clásica",
     "serie": {
@@ -1506,6 +1492,20 @@
     },
     "logo": null,
     "symbol": null,
+    "cardCount": {
+      "official": 25,
+      "total": 25
+    }
+  },
+  {
+    "id": "cel25",
+    "name": "Celebraciones",
+    "serie": {
+      "id": "swsh",
+      "name": "Espada y Escudo"
+    },
+    "logo": "https://assets.tcgdex.net/es/swsh/cel25/logo",
+    "symbol": "https://assets.tcgdex.net/univ/swsh/cel25/symbol",
     "cardCount": {
       "official": 25,
       "total": 25
@@ -1624,20 +1624,6 @@
     }
   },
   {
-    "id": "swsh12tg",
-    "name": "Tempestad Plateada Galería de Entrenador",
-    "serie": {
-      "id": "swsh",
-      "name": "Espada y Escudo"
-    },
-    "logo": null,
-    "symbol": null,
-    "cardCount": {
-      "official": 30,
-      "total": 30
-    }
-  },
-  {
     "id": "swsh12",
     "name": "Tempestad Plateada",
     "serie": {
@@ -1649,6 +1635,20 @@
     "cardCount": {
       "official": 195,
       "total": 215
+    }
+  },
+  {
+    "id": "swsh12tg",
+    "name": "Tempestad Plateada Galería de Entrenador",
+    "serie": {
+      "id": "swsh",
+      "name": "Espada y Escudo"
+    },
+    "logo": null,
+    "symbol": null,
+    "cardCount": {
+      "official": 30,
+      "total": 30
     }
   },
   {
@@ -1680,20 +1680,6 @@
     }
   },
   {
-    "id": "svp",
-    "name": "SVP Black Star Promos",
-    "serie": {
-      "id": "sv",
-      "name": "Escarlata y Púrpura"
-    },
-    "logo": null,
-    "symbol": null,
-    "cardCount": {
-      "official": 225,
-      "total": 225
-    }
-  },
-  {
     "id": "sv01",
     "name": "Escarlata y Púrpura",
     "serie": {
@@ -1719,6 +1705,20 @@
     "cardCount": {
       "official": 24,
       "total": 24
+    }
+  },
+  {
+    "id": "svp",
+    "name": "SVP Black Star Promos",
+    "serie": {
+      "id": "sv",
+      "name": "Escarlata y Púrpura"
+    },
+    "logo": null,
+    "symbol": null,
+    "cardCount": {
+      "official": 225,
+      "total": 225
     }
   },
   {
@@ -1904,20 +1904,6 @@
     }
   },
   {
-    "id": "sv10.5b",
-    "name": "Fulgor Negro",
-    "serie": {
-      "id": "sv",
-      "name": "Escarlata y Púrpura"
-    },
-    "logo": null,
-    "symbol": "https://assets.tcgdex.net/univ/sv/sv10.5b/symbol",
-    "cardCount": {
-      "official": 86,
-      "total": 172
-    }
-  },
-  {
     "id": "sv10.5w",
     "name": "Llama Blanca",
     "serie": {
@@ -1932,17 +1918,17 @@
     }
   },
   {
-    "id": "P-A",
-    "name": "Promo-A",
+    "id": "sv10.5b",
+    "name": "Fulgor Negro",
     "serie": {
-      "id": "tcgp",
-      "name": "Juego de Cartas Coleccionables Pokémon Pocket"
+      "id": "sv",
+      "name": "Escarlata y Púrpura"
     },
     "logo": null,
-    "symbol": null,
+    "symbol": "https://assets.tcgdex.net/univ/sv/sv10.5b/symbol",
     "cardCount": {
-      "official": 0,
-      "total": 92
+      "official": 86,
+      "total": 172
     }
   },
   {
@@ -1957,6 +1943,20 @@
     "cardCount": {
       "official": 226,
       "total": 286
+    }
+  },
+  {
+    "id": "P-A",
+    "name": "Promo-A",
+    "serie": {
+      "id": "tcgp",
+      "name": "Juego de Cartas Coleccionables Pokémon Pocket"
+    },
+    "logo": null,
+    "symbol": null,
+    "cardCount": {
+      "official": 0,
+      "total": 92
     }
   },
   {
@@ -2124,7 +2124,7 @@
     "symbol": null,
     "cardCount": {
       "official": 0,
-      "total": 96
+      "total": 103
     }
   },
   {

@@ -10979,6 +10979,54 @@
   },
   {
     "category": "Entrenador",
+    "id": "A3-154",
+    "illustrator": "En Morikura",
+    "image": "https://assets.tcgdex.net/es/tcgp/A3/154",
+    "localId": "154",
+    "name": "Lulú",
+    "rarity": "Dos Diamantes",
+    "set": {
+      "cardCount": {
+        "official": 155,
+        "total": 239
+      },
+      "id": "A3",
+      "name": "Guardianes Celestiales"
+    },
+    "variants": {
+      "firstEdition": false,
+      "holo": false,
+      "normal": true,
+      "reverse": false,
+      "wPromo": false
+    },
+    "variants_detailed": [
+      {
+        "type": "normal",
+        "size": "estándar",
+        "variantId": "generated"
+      }
+    ],
+    "effect": "Cura todos los puntos de daño a 1 de tus Shiinotic o tus Tsareena. Si lo haces, descarta todas las Energías de ese Pokémon.",
+    "trainerType": "Partidario",
+    "legal": {
+      "standard": false,
+      "expanded": false
+    },
+    "boosters": [
+      {
+        "id": "boo_A3-solgaleo",
+        "name": "Solgaleo"
+      }
+    ],
+    "updated": "2025-05-18T00:53:26+02:00",
+    "pricing": {
+      "cardmarket": null,
+      "tcgplayer": null
+    }
+  },
+  {
+    "category": "Entrenador",
     "id": "A3-155",
     "illustrator": "hechima",
     "image": "https://assets.tcgdex.net/es/tcgp/A3/155",
