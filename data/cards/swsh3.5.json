@@ -82,15 +82,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.914Z",
+        "updated": "2026-12-31T12:12:59.197Z",
         "unit": "EUR",
         "idProduct": 499860,
         "avg": 3.41,
         "low": 2,
         "trend": 3.72,
-        "avg1": 3.81,
-        "avg7": 3.65,
-        "avg30": 3.42,
+        "avg1": 3,
+        "avg7": 3.33,
+        "avg30": 3.43,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 2.88,
@@ -100,14 +100,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 222990,
           "lowPrice": 1.7,
           "midPrice": 3,
           "highPrice": 96.94,
-          "marketPrice": 2.84,
-          "directLowPrice": 3.68
+          "marketPrice": 2.89,
+          "directLowPrice": 3.26
         }
       }
     }
@@ -185,31 +185,31 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.762Z",
+        "updated": "2026-12-31T12:12:59.170Z",
         "unit": "EUR",
         "idProduct": 499865,
         "avg": 0.08,
         "low": 0.02,
         "trend": 0.08,
-        "avg1": 0.06,
-        "avg7": 0.07,
+        "avg1": 0.09,
+        "avg7": 0.08,
         "avg30": 0.08,
         "avg-holo": 0.45,
         "low-holo": 0.02,
-        "trend-holo": 0.47,
-        "avg1-holo": 0.35,
-        "avg7-holo": 0.32,
-        "avg30-holo": 0.42
+        "trend-holo": 0.42,
+        "avg1-holo": 0.19,
+        "avg7-holo": 0.31,
+        "avg30-holo": 0.44
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "reverse-holofoil": {
           "productId": 222995,
           "lowPrice": 0.19,
           "midPrice": 0.8,
           "highPrice": 18.15,
-          "marketPrice": 0.8,
+          "marketPrice": 0.79,
           "directLowPrice": null
         },
         "normal": {
@@ -217,8 +217,8 @@
           "lowPrice": 0.05,
           "midPrice": 0.35,
           "highPrice": 2,
-          "marketPrice": 0.32,
-          "directLowPrice": 0.3
+          "marketPrice": 0.34,
+          "directLowPrice": 0.24
         }
       }
     }
@@ -296,7 +296,7 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.914Z",
+        "updated": "2026-12-31T12:12:59.170Z",
         "unit": "EUR",
         "idProduct": 499870,
         "avg": 0.04,
@@ -307,20 +307,20 @@
         "avg30": 0.05,
         "avg-holo": 0.24,
         "low-holo": 0.05,
-        "trend-holo": 0.29,
-        "avg1-holo": 0.49,
-        "avg7-holo": 0.28,
+        "trend-holo": 0.27,
+        "avg1-holo": 0.13,
+        "avg7-holo": 0.27,
         "avg30-holo": 0.22
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "normal": {
           "productId": 222997,
           "lowPrice": 0.01,
           "midPrice": 0.2,
           "highPrice": 25,
-          "marketPrice": 0.13,
+          "marketPrice": 0.14,
           "directLowPrice": 0.05
         },
         "reverse-holofoil": {
@@ -408,25 +408,25 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.762Z",
+        "updated": "2026-12-31T12:12:59.162Z",
         "unit": "EUR",
         "idProduct": 499875,
         "avg": 0.07,
         "low": 0.02,
         "trend": 0.1,
-        "avg1": 0.1,
-        "avg7": 0.11,
+        "avg1": 0.13,
+        "avg7": 0.08,
         "avg30": 0.07,
         "avg-holo": 0.32,
         "low-holo": 0.05,
-        "trend-holo": 0.28,
-        "avg1-holo": 0.4,
+        "trend-holo": 0.27,
+        "avg1-holo": 0.34,
         "avg7-holo": 0.41,
-        "avg30-holo": 0.33
+        "avg30-holo": 0.34
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "reverse-holofoil": {
           "productId": 222998,
           "lowPrice": 0.1,
@@ -524,15 +524,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.739Z",
+        "updated": "2027-01-01T07:00:12.375Z",
         "unit": "EUR",
         "idProduct": 499880,
-        "avg": 0.95,
+        "avg": 1.07,
         "low": 0.2,
-        "trend": 1.1,
-        "avg1": 0.5,
-        "avg7": 0.99,
-        "avg30": 0.89,
+        "trend": 1.24,
+        "avg1": 0.83,
+        "avg7": 1.14,
+        "avg30": 0.9,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 1.62,
@@ -542,14 +542,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "holofoil": {
           "productId": 223001,
           "lowPrice": 0.5,
           "midPrice": 0.99,
-          "highPrice": 10.41,
+          "highPrice": 10.79,
           "marketPrice": 0.76,
-          "directLowPrice": 0.82
+          "directLowPrice": 0.99
         }
       }
     }
@@ -635,39 +635,39 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.762Z",
+        "updated": "2027-01-01T07:00:12.375Z",
         "unit": "EUR",
         "idProduct": 499885,
-        "avg": 0.13,
+        "avg": 0.11,
         "low": 0.02,
-        "trend": 0.17,
-        "avg1": 0.11,
+        "trend": 0.13,
+        "avg1": 0.04,
         "avg7": 0.13,
         "avg30": 0.14,
-        "avg-holo": 0.59,
-        "low-holo": 0.1,
-        "trend-holo": 0.62,
-        "avg1-holo": 0.38,
-        "avg7-holo": 0.57,
-        "avg30-holo": 0.57
+        "avg-holo": 0.49,
+        "low-holo": 0.03,
+        "trend-holo": 0.52,
+        "avg1-holo": 0.3,
+        "avg7-holo": 0.41,
+        "avg30-holo": 0.55
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "reverse-holofoil": {
           "productId": 223002,
           "lowPrice": 0.2,
           "midPrice": 0.48,
           "highPrice": 18.52,
-          "marketPrice": 0.47,
+          "marketPrice": 0.48,
           "directLowPrice": null
         },
         "normal": {
           "productId": 223002,
           "lowPrice": 0.03,
-          "midPrice": 0.27,
+          "midPrice": 0.26,
           "highPrice": 18.94,
-          "marketPrice": 0.27,
+          "marketPrice": 0.28,
           "directLowPrice": null
         }
       }
@@ -754,29 +754,29 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.739Z",
+        "updated": "2027-01-01T07:00:12.527Z",
         "unit": "EUR",
         "idProduct": 499890,
-        "avg": 0.1,
+        "avg": 0.11,
         "low": 0.02,
         "trend": 0.09,
-        "avg1": 0.03,
-        "avg7": 0.15,
-        "avg30": 0.1,
-        "avg-holo": 0.34,
+        "avg1": 0.2,
+        "avg7": 0.13,
+        "avg30": 0.12,
+        "avg-holo": 0.38,
         "low-holo": 0.05,
-        "trend-holo": 0.34,
-        "avg1-holo": 0.05,
-        "avg7-holo": 0.36,
-        "avg30-holo": 0.27
+        "trend-holo": 0.36,
+        "avg1-holo": 0.53,
+        "avg7-holo": 0.46,
+        "avg30-holo": 0.31
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "normal": {
           "productId": 223003,
           "lowPrice": 0.03,
-          "midPrice": 0.23,
+          "midPrice": 0.24,
           "highPrice": 19.56,
           "marketPrice": 0.24,
           "directLowPrice": null
@@ -784,10 +784,10 @@
         "reverse-holofoil": {
           "productId": 223003,
           "lowPrice": 0.1,
-          "midPrice": 0.34,
+          "midPrice": 0.37,
           "highPrice": 14.14,
-          "marketPrice": 0.31,
-          "directLowPrice": null
+          "marketPrice": 0.36,
+          "directLowPrice": 0.26
         }
       }
     }
@@ -875,15 +875,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.739Z",
+        "updated": "2026-12-31T12:12:59.180Z",
         "unit": "EUR",
         "idProduct": 499895,
         "avg": 2.06,
         "low": 0.7,
-        "trend": 2.49,
-        "avg1": 1.85,
+        "trend": 2.74,
+        "avg1": 2.83,
         "avg7": 2.29,
-        "avg30": 1.96,
+        "avg30": 2.07,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 1.9,
@@ -893,14 +893,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 222329,
           "lowPrice": 0.85,
-          "midPrice": 1.77,
+          "midPrice": 1.76,
           "highPrice": 16.24,
-          "marketPrice": 1.77,
-          "directLowPrice": 2.36
+          "marketPrice": 1.83,
+          "directLowPrice": 2.5
         }
       }
     }
@@ -987,39 +987,39 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.739Z",
+        "updated": "2027-01-01T07:00:12.367Z",
         "unit": "EUR",
         "idProduct": 499900,
-        "avg": 0.04,
+        "avg": 0.05,
         "low": 0.02,
         "trend": 0.06,
-        "avg1": 0.1,
+        "avg1": 0.06,
         "avg7": 0.04,
         "avg30": 0.04,
-        "avg-holo": 0.25,
+        "avg-holo": 0.24,
         "low-holo": 0.05,
-        "trend-holo": 0.23,
-        "avg1-holo": 0.07,
-        "avg7-holo": 0.24,
+        "trend-holo": 0.21,
+        "avg1-holo": 0.15,
+        "avg7-holo": 0.25,
         "avg30-holo": 0.2
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "normal": {
           "productId": 223004,
           "lowPrice": 0.01,
-          "midPrice": 0.2,
+          "midPrice": 0.19,
           "highPrice": 5,
-          "marketPrice": 0.11,
-          "directLowPrice": 0.05
+          "marketPrice": 0.1,
+          "directLowPrice": 0.04
         },
         "reverse-holofoil": {
           "productId": 223004,
-          "lowPrice": 0.09,
+          "lowPrice": 0.1,
           "midPrice": 0.25,
           "highPrice": 2.31,
-          "marketPrice": 0.23,
+          "marketPrice": 0.22,
           "directLowPrice": 0.1
         }
       }
@@ -1111,37 +1111,37 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.722Z",
+        "updated": "2027-01-01T07:00:12.527Z",
         "unit": "EUR",
         "idProduct": 499905,
-        "avg": 0.16,
+        "avg": 0.18,
         "low": 0.02,
-        "trend": 0.2,
-        "avg1": 0.05,
-        "avg7": 0.2,
+        "trend": 0.22,
+        "avg1": 0.15,
+        "avg7": 0.22,
         "avg30": 0.15,
-        "avg-holo": 0.34,
+        "avg-holo": 0.37,
         "low-holo": 0.02,
-        "trend-holo": 0.32,
-        "avg1-holo": 0.5,
-        "avg7-holo": 0.37,
-        "avg30-holo": 0.3
+        "trend-holo": 0.3,
+        "avg1-holo": 0.22,
+        "avg7-holo": 0.38,
+        "avg30-holo": 0.29
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "holofoil": {
           "productId": 223005,
           "lowPrice": 0.03,
           "midPrice": 0.25,
           "highPrice": 6.22,
-          "marketPrice": 0.23,
-          "directLowPrice": 0.08
+          "marketPrice": 0.21,
+          "directLowPrice": 0.1
         },
         "reverse-holofoil": {
           "productId": 223005,
           "lowPrice": 0.09,
-          "midPrice": 0.25,
+          "midPrice": 0.26,
           "highPrice": 2.94,
           "marketPrice": 0.23,
           "directLowPrice": 0.2
@@ -1222,29 +1222,29 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.739Z",
+        "updated": "2027-01-01T07:00:12.375Z",
         "unit": "EUR",
         "idProduct": 499910,
         "avg": 0.04,
         "low": 0.02,
         "trend": 0.04,
-        "avg1": 0.07,
-        "avg7": 0.03,
+        "avg1": 0.06,
+        "avg7": 0.05,
         "avg30": 0.04,
-        "avg-holo": 0.25,
+        "avg-holo": 0.23,
         "low-holo": 0.02,
         "trend-holo": 0.22,
-        "avg1-holo": 0.02,
-        "avg7-holo": 0.2,
+        "avg1-holo": 0.24,
+        "avg7-holo": 0.23,
         "avg30-holo": 0.2
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "normal": {
           "productId": 223006,
           "lowPrice": 0.01,
-          "midPrice": 0.19,
+          "midPrice": 0.18,
           "highPrice": 19.56,
           "marketPrice": 0.13,
           "directLowPrice": 0.05
@@ -1253,9 +1253,9 @@
           "productId": 223006,
           "lowPrice": 0.1,
           "midPrice": 0.29,
-          "highPrice": 10.79,
+          "highPrice": 10.77,
           "marketPrice": 0.28,
-          "directLowPrice": 0.25
+          "directLowPrice": 0.24
         }
       }
     }
@@ -1334,39 +1334,39 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.930Z",
+        "updated": "2027-01-01T07:00:12.367Z",
         "unit": "EUR",
         "idProduct": 499915,
-        "avg": 0.07,
+        "avg": 0.06,
         "low": 0.02,
-        "trend": 0.07,
-        "avg1": 0.1,
-        "avg7": 0.05,
+        "trend": 0.06,
+        "avg1": 0.06,
+        "avg7": 0.06,
         "avg30": 0.06,
         "avg-holo": 0.27,
         "low-holo": 0.04,
-        "trend-holo": 0.27,
-        "avg1-holo": 0.05,
-        "avg7-holo": 0.25,
+        "trend-holo": 0.29,
+        "avg1-holo": 0.23,
+        "avg7-holo": 0.27,
         "avg30-holo": 0.25
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "reverse-holofoil": {
           "productId": 223007,
           "lowPrice": 0.1,
           "midPrice": 0.3,
           "highPrice": 19.56,
-          "marketPrice": 0.26,
+          "marketPrice": 0.28,
           "directLowPrice": 0.15
         },
         "normal": {
           "productId": 223007,
           "lowPrice": 0.01,
           "midPrice": 0.2,
-          "highPrice": 5,
-          "marketPrice": 0.17,
+          "highPrice": 19,
+          "marketPrice": 0.18,
           "directLowPrice": 0.04
         }
       }
@@ -1452,15 +1452,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.739Z",
+        "updated": "2027-01-01T07:00:12.367Z",
         "unit": "EUR",
         "idProduct": 499920,
-        "avg": 1.91,
+        "avg": 2.08,
         "low": 0.69,
-        "trend": 2.32,
-        "avg1": 3.49,
-        "avg7": 2.11,
-        "avg30": 1.87,
+        "trend": 2.51,
+        "avg1": 2.67,
+        "avg7": 2.13,
+        "avg30": 1.92,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 1.56,
@@ -1470,14 +1470,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "holofoil": {
           "productId": 223008,
           "lowPrice": 0.25,
-          "midPrice": 1.57,
+          "midPrice": 1.5,
           "highPrice": 39.99,
-          "marketPrice": 1.34,
-          "directLowPrice": 1.78
+          "marketPrice": 1.25,
+          "directLowPrice": 2.02
         }
       }
     }
@@ -1561,15 +1561,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.930Z",
+        "updated": "2026-12-31T12:12:59.155Z",
         "unit": "EUR",
         "idProduct": 499925,
         "avg": 1,
         "low": 0.4,
-        "trend": 1.45,
-        "avg1": 3,
-        "avg7": 1.27,
-        "avg30": 1.03,
+        "trend": 1.52,
+        "avg1": 0.98,
+        "avg7": 1.57,
+        "avg30": 1.12,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 1.33,
@@ -1579,13 +1579,13 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 223009,
-          "lowPrice": 0.55,
+          "lowPrice": 0.5,
           "midPrice": 0.99,
-          "highPrice": 9.99,
-          "marketPrice": 0.67,
+          "highPrice": 5,
+          "marketPrice": 0.69,
           "directLowPrice": 0.7
         }
       }
@@ -1669,15 +1669,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.762Z",
+        "updated": "2027-01-01T07:00:12.397Z",
         "unit": "EUR",
         "idProduct": 499930,
         "avg": 2.78,
         "low": 0.5,
-        "trend": 2.79,
-        "avg1": 1.5,
-        "avg7": 2.91,
-        "avg30": 2.48,
+        "trend": 2.9,
+        "avg1": 4.43,
+        "avg7": 2.93,
+        "avg30": 2.54,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 4.35,
@@ -1687,14 +1687,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "holofoil": {
           "productId": 223010,
-          "lowPrice": 1.37,
-          "midPrice": 2.3,
+          "lowPrice": 1.38,
+          "midPrice": 2.35,
           "highPrice": 96.95,
-          "marketPrice": 1.99,
-          "directLowPrice": 2.27
+          "marketPrice": 2.04,
+          "directLowPrice": 2.71
         }
       }
     }
@@ -1778,15 +1778,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.762Z",
+        "updated": "2026-12-31T12:12:59.163Z",
         "unit": "EUR",
         "idProduct": 499935,
         "avg": 1.65,
         "low": 0.89,
-        "trend": 1.51,
-        "avg1": 1.95,
-        "avg7": 1.47,
-        "avg30": 1.61,
+        "trend": 1.58,
+        "avg1": 1.54,
+        "avg7": 1.73,
+        "avg30": 1.65,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 1.19,
@@ -1796,14 +1796,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 222327,
-          "lowPrice": 0.9,
-          "midPrice": 2.13,
+          "lowPrice": 1,
+          "midPrice": 2.09,
           "highPrice": 17.18,
-          "marketPrice": 2.02,
-          "directLowPrice": 3.2
+          "marketPrice": 1.9,
+          "directLowPrice": 2.13
         }
       }
     }
@@ -1879,15 +1879,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.762Z",
+        "updated": "2026-12-31T12:12:59.170Z",
         "unit": "EUR",
         "idProduct": 499940,
         "avg": 3.14,
-        "low": 1,
-        "trend": 3.93,
-        "avg1": 2.8,
-        "avg7": 4.14,
-        "avg30": 3.21,
+        "low": 1.5,
+        "trend": 3.84,
+        "avg1": 3,
+        "avg7": 3.5,
+        "avg30": 3.22,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 4.57,
@@ -1897,14 +1897,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 222328,
           "lowPrice": 3.15,
-          "midPrice": 5,
-          "highPrice": 4296.8,
-          "marketPrice": 4.92,
-          "directLowPrice": 6.42
+          "midPrice": 5.04,
+          "highPrice": 4296.7,
+          "marketPrice": 5.01,
+          "directLowPrice": 5.03
         }
       }
     }
@@ -1996,25 +1996,25 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.912Z",
+        "updated": "2026-12-31T12:12:59.155Z",
         "unit": "EUR",
         "idProduct": 499945,
         "avg": 0.06,
         "low": 0.02,
-        "trend": 0.06,
-        "avg1": 0.1,
-        "avg7": 0.08,
+        "trend": 0.07,
+        "avg1": 0.02,
+        "avg7": 0.09,
         "avg30": 0.06,
         "avg-holo": 0.26,
         "low-holo": 0.02,
-        "trend-holo": 0.26,
+        "trend-holo": 0.24,
         "avg1-holo": 0.1,
-        "avg7-holo": 0.26,
+        "avg7-holo": 0.24,
         "avg30-holo": 0.26
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "reverse-holofoil": {
           "productId": 223011,
           "lowPrice": 0.04,
@@ -2027,8 +2027,8 @@
           "productId": 223011,
           "lowPrice": 0.02,
           "midPrice": 0.2,
-          "highPrice": 10.41,
-          "marketPrice": 0.15,
+          "highPrice": 10.71,
+          "marketPrice": 0.16,
           "directLowPrice": 0.05
         }
       }
@@ -2121,25 +2121,25 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.762Z",
+        "updated": "2026-12-31T12:12:59.180Z",
         "unit": "EUR",
         "idProduct": 499950,
         "avg": 0.09,
         "low": 0.02,
-        "trend": 0.09,
-        "avg1": 0.02,
-        "avg7": 0.09,
+        "trend": 0.11,
+        "avg1": 0.08,
+        "avg7": 0.11,
         "avg30": 0.09,
         "avg-holo": 0.3,
         "low-holo": 0.02,
-        "trend-holo": 0.27,
-        "avg1-holo": 0.1,
-        "avg7-holo": 0.31,
-        "avg30-holo": 0.26
+        "trend-holo": 0.28,
+        "avg1-holo": 0.36,
+        "avg7-holo": 0.3,
+        "avg30-holo": 0.27
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "reverse-holofoil": {
           "productId": 223012,
           "lowPrice": 0.1,
@@ -2151,9 +2151,9 @@
         "normal": {
           "productId": 223012,
           "lowPrice": 0.04,
-          "midPrice": 0.23,
+          "midPrice": 0.24,
           "highPrice": 19.56,
-          "marketPrice": 0.23,
+          "marketPrice": 0.24,
           "directLowPrice": 0.1
         }
       }
@@ -2247,31 +2247,31 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.722Z",
+        "updated": "2027-01-01T07:00:12.527Z",
         "unit": "EUR",
         "idProduct": 499955,
         "avg": 0.26,
         "low": 0.02,
-        "trend": 0.38,
-        "avg1": 0.34,
-        "avg7": 0.35,
-        "avg30": 0.26,
+        "trend": 0.4,
+        "avg1": 0.65,
+        "avg7": 0.44,
+        "avg30": 0.27,
         "avg-holo": 0.41,
         "low-holo": 0.02,
-        "trend-holo": 0.42,
-        "avg1-holo": 0.49,
-        "avg7-holo": 0.46,
-        "avg30-holo": 0.43
+        "trend-holo": 0.44,
+        "avg1-holo": 0.34,
+        "avg7-holo": 0.47,
+        "avg30-holo": 0.42
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "reverse-holofoil": {
           "productId": 223013,
           "lowPrice": 0.12,
           "midPrice": 0.34,
           "highPrice": 6.58,
-          "marketPrice": 0.34,
+          "marketPrice": 0.33,
           "directLowPrice": 0.3
         },
         "holofoil": {
@@ -2279,7 +2279,7 @@
           "lowPrice": 0.07,
           "midPrice": 0.3,
           "highPrice": 15.24,
-          "marketPrice": 0.28,
+          "marketPrice": 0.25,
           "directLowPrice": 0.2
         }
       }
@@ -2369,15 +2369,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.722Z",
+        "updated": "2027-01-01T07:00:12.367Z",
         "unit": "EUR",
         "idProduct": 499960,
         "avg": 1.22,
         "low": 0.15,
-        "trend": 1.45,
-        "avg1": 1.5,
-        "avg7": 1.25,
-        "avg30": 1.19,
+        "trend": 1.55,
+        "avg1": 1.19,
+        "avg7": 1.35,
+        "avg30": 1.25,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 1.23,
@@ -2387,14 +2387,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "holofoil": {
           "productId": 223014,
           "lowPrice": 0.48,
-          "midPrice": 1.04,
+          "midPrice": 1.05,
           "highPrice": 50,
-          "marketPrice": 0.87,
-          "directLowPrice": 1.16
+          "marketPrice": 0.91,
+          "directLowPrice": 0.91
         }
       }
     }
@@ -2478,15 +2478,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.722Z",
+        "updated": "2027-01-01T07:00:12.384Z",
         "unit": "EUR",
         "idProduct": 499965,
         "avg": 1.73,
         "low": 0.39,
-        "trend": 1.52,
-        "avg1": 0.85,
-        "avg7": 1.52,
-        "avg30": 1.5,
+        "trend": 1.36,
+        "avg1": 0.65,
+        "avg7": 1.42,
+        "avg30": 1.49,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 1.44,
@@ -2496,14 +2496,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "holofoil": {
           "productId": 223015,
           "lowPrice": 1.3,
           "midPrice": 2.61,
-          "highPrice": 96.95,
-          "marketPrice": 2.62,
-          "directLowPrice": 3.52
+          "highPrice": 4321,
+          "marketPrice": 2.58,
+          "directLowPrice": 2.42
         }
       }
     }
@@ -2585,15 +2585,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.727Z",
+        "updated": "2026-12-31T12:12:59.171Z",
         "unit": "EUR",
         "idProduct": 499970,
         "avg": 5.35,
-        "low": 1.8,
-        "trend": 5.69,
-        "avg1": 4.25,
-        "avg7": 4.86,
-        "avg30": 4.7,
+        "low": 2,
+        "trend": 5.2,
+        "avg1": 3.9,
+        "avg7": 4.58,
+        "avg30": 4.62,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 3.05,
@@ -2603,14 +2603,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 223016,
           "lowPrice": 4.75,
-          "midPrice": 6.61,
-          "highPrice": 4296.8,
-          "marketPrice": 6.61,
-          "directLowPrice": 9.64
+          "midPrice": 6.7,
+          "highPrice": 4321,
+          "marketPrice": 6.8,
+          "directLowPrice": 12.66
         }
       }
     }
@@ -2697,17 +2697,17 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.736Z",
+        "updated": "2026-12-31T12:12:59.170Z",
         "unit": "EUR",
         "idProduct": 499975,
         "avg": 0.06,
         "low": 0.02,
-        "trend": 0.06,
-        "avg1": 0.03,
+        "trend": 0.05,
+        "avg1": 0.05,
         "avg7": 0.07,
         "avg30": 0.06,
         "avg-holo": 0.39,
-        "low-holo": 0.05,
+        "low-holo": 0.02,
         "trend-holo": 0.37,
         "avg1-holo": 0.2,
         "avg7-holo": 0.34,
@@ -2715,13 +2715,13 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "normal": {
           "productId": 223017,
           "lowPrice": 0.03,
           "midPrice": 0.2,
-          "highPrice": 13.65,
-          "marketPrice": 0.18,
+          "highPrice": 13.55,
+          "marketPrice": 0.17,
           "directLowPrice": 0.1
         },
         "reverse-holofoil": {
@@ -2818,31 +2818,31 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.720Z",
+        "updated": "2027-01-01T07:00:12.367Z",
         "unit": "EUR",
         "idProduct": 499980,
         "avg": 0.1,
         "low": 0.02,
         "trend": 0.1,
-        "avg1": 0.05,
-        "avg7": 0.11,
-        "avg30": 0.09,
+        "avg1": 0.1,
+        "avg7": 0.09,
+        "avg30": 0.1,
         "avg-holo": 0.74,
         "low-holo": 0.09,
-        "trend-holo": 0.5,
-        "avg1-holo": 0.26,
+        "trend-holo": 0.47,
+        "avg1-holo": 0.38,
         "avg7-holo": 0.33,
-        "avg30-holo": 0.55
+        "avg30-holo": 0.56
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "reverse-holofoil": {
           "productId": 223018,
-          "lowPrice": 0.08,
+          "lowPrice": 0.11,
           "midPrice": 0.32,
           "highPrice": 19.56,
-          "marketPrice": 0.31,
+          "marketPrice": 0.29,
           "directLowPrice": null
         },
         "normal": {
@@ -2941,31 +2941,31 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.722Z",
+        "updated": "2027-01-01T07:00:12.527Z",
         "unit": "EUR",
         "idProduct": 499985,
         "avg": 0.3,
         "low": 0.02,
         "trend": 0.29,
-        "avg1": 0.2,
+        "avg1": 0.3,
         "avg7": 0.28,
         "avg30": 0.35,
         "avg-holo": 0.57,
         "low-holo": 0.02,
-        "trend-holo": 0.41,
-        "avg1-holo": 0.25,
+        "trend-holo": 0.44,
+        "avg1-holo": 0.44,
         "avg7-holo": 0.39,
         "avg30-holo": 0.49
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "reverse-holofoil": {
           "productId": 223019,
-          "lowPrice": 0.19,
-          "midPrice": 0.42,
+          "lowPrice": 0.16,
+          "midPrice": 0.4,
           "highPrice": 19.56,
-          "marketPrice": 0.38,
+          "marketPrice": 0.35,
           "directLowPrice": null
         },
         "holofoil": {
@@ -3059,15 +3059,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.762Z",
+        "updated": "2026-12-31T12:12:59.162Z",
         "unit": "EUR",
         "idProduct": 499990,
         "avg": 2.62,
         "low": 0.3,
-        "trend": 2.53,
-        "avg1": 2.3,
-        "avg7": 2.37,
-        "avg30": 2.6,
+        "trend": 2.12,
+        "avg1": 2,
+        "avg7": 2.16,
+        "avg30": 2.62,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 1.29,
@@ -3077,13 +3077,13 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 222330,
-          "lowPrice": 2.1,
-          "midPrice": 3.8,
-          "highPrice": 32.09,
-          "marketPrice": 3.69,
+          "lowPrice": 2,
+          "midPrice": 3.79,
+          "highPrice": 49.99,
+          "marketPrice": 3.44,
           "directLowPrice": null
         }
       }
@@ -3173,7 +3173,7 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.930Z",
+        "updated": "2026-12-31T12:12:59.171Z",
         "unit": "EUR",
         "idProduct": 499995,
         "avg": 0.24,
@@ -3184,20 +3184,20 @@
         "avg30": 0.21,
         "avg-holo": 0.36,
         "low-holo": 0.02,
-        "trend-holo": 0.32,
-        "avg1-holo": 0.45,
-        "avg7-holo": 0.37,
+        "trend-holo": 0.29,
+        "avg1-holo": 0.25,
+        "avg7-holo": 0.36,
         "avg30-holo": 0.37
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 223020,
           "lowPrice": 0.05,
           "midPrice": 0.25,
           "highPrice": 6.25,
-          "marketPrice": 0.25,
+          "marketPrice": 0.23,
           "directLowPrice": 0.14
         },
         "reverse-holofoil": {
@@ -3292,7 +3292,7 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.902Z",
+        "updated": "2026-12-31T12:12:59.180Z",
         "unit": "EUR",
         "idProduct": 500000,
         "avg": 0.05,
@@ -3310,22 +3310,22 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "normal": {
           "productId": 223021,
           "lowPrice": 0.02,
           "midPrice": 0.24,
           "highPrice": 1.72,
           "marketPrice": 0.24,
-          "directLowPrice": 0.09
+          "directLowPrice": 0.1
         },
         "reverse-holofoil": {
           "productId": 223021,
-          "lowPrice": 0.08,
+          "lowPrice": 0.09,
           "midPrice": 0.35,
           "highPrice": 2,
-          "marketPrice": 0.33,
-          "directLowPrice": 0.24
+          "marketPrice": 0.32,
+          "directLowPrice": 0.26
         }
       }
     }
@@ -3413,28 +3413,28 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.720Z",
+        "updated": "2026-12-31T12:12:59.163Z",
         "unit": "EUR",
         "idProduct": 500005,
         "avg": 0.19,
         "low": 0.02,
-        "trend": 0.18,
-        "avg1": 0.14,
-        "avg7": 0.13,
-        "avg30": 0.19,
+        "trend": 0.19,
+        "avg1": 0.16,
+        "avg7": 0.14,
+        "avg30": 0.18,
         "avg-holo": 0.39,
         "low-holo": 0.05,
-        "trend-holo": 0.4,
-        "avg1-holo": 0.26,
-        "avg7-holo": 0.38,
+        "trend-holo": 0.39,
+        "avg1-holo": 0.25,
+        "avg7-holo": 0.4,
         "avg30-holo": 0.35
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "reverse-holofoil": {
           "productId": 223022,
-          "lowPrice": 0.17,
+          "lowPrice": 0.16,
           "midPrice": 0.32,
           "highPrice": 13.34,
           "marketPrice": 0.3,
@@ -3445,7 +3445,7 @@
           "lowPrice": 0.03,
           "midPrice": 0.26,
           "highPrice": 5,
-          "marketPrice": 0.26,
+          "marketPrice": 0.25,
           "directLowPrice": 0.13
         }
       }
@@ -3524,37 +3524,37 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.727Z",
+        "updated": "2026-12-31T12:12:59.171Z",
         "unit": "EUR",
         "idProduct": 500010,
         "avg": 0.04,
         "low": 0.02,
         "trend": 0.05,
-        "avg1": 0.12,
-        "avg7": 0.05,
+        "avg1": 0.02,
+        "avg7": 0.06,
         "avg30": 0.04,
         "avg-holo": 0.31,
         "low-holo": 0.02,
-        "trend-holo": 0.22,
-        "avg1-holo": 0.09,
-        "avg7-holo": 0.26,
+        "trend-holo": 0.23,
+        "avg1-holo": 0.3,
+        "avg7-holo": 0.27,
         "avg30-holo": 0.22
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "reverse-holofoil": {
           "productId": 223023,
           "lowPrice": 0.1,
           "midPrice": 0.26,
           "highPrice": 19.56,
-          "marketPrice": 0.21,
+          "marketPrice": 0.2,
           "directLowPrice": null
         },
         "normal": {
           "productId": 223023,
           "lowPrice": 0.01,
-          "midPrice": 0.19,
+          "midPrice": 0.18,
           "highPrice": 19.56,
           "marketPrice": 0.11,
           "directLowPrice": 0.05
@@ -3642,15 +3642,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.906Z",
+        "updated": "2027-01-01T07:00:12.372Z",
         "unit": "EUR",
         "idProduct": 500015,
         "avg": 0.96,
         "low": 0.25,
-        "trend": 1.05,
-        "avg1": 2,
-        "avg7": 1.06,
-        "avg30": 0.99,
+        "trend": 1.03,
+        "avg1": 0.75,
+        "avg7": 1.05,
+        "avg30": 0.97,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 1.18,
@@ -3660,14 +3660,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "holofoil": {
           "productId": 223024,
-          "lowPrice": 0.47,
-          "midPrice": 0.91,
+          "lowPrice": 0.46,
+          "midPrice": 0.92,
           "highPrice": 15.78,
           "marketPrice": 0.66,
-          "directLowPrice": 0.84
+          "directLowPrice": 0.88
         }
       }
     }
@@ -3753,39 +3753,39 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.720Z",
+        "updated": "2027-01-01T07:00:12.527Z",
         "unit": "EUR",
         "idProduct": 500020,
         "avg": 0.04,
         "low": 0.02,
-        "trend": 0.08,
-        "avg1": 0.03,
+        "trend": 0.09,
+        "avg1": 0.04,
         "avg7": 0.07,
         "avg30": 0.04,
         "avg-holo": 0.26,
         "low-holo": 0.02,
         "trend-holo": 0.26,
-        "avg1-holo": 0.49,
-        "avg7-holo": 0.25,
-        "avg30-holo": 0.23
+        "avg1-holo": 0.22,
+        "avg7-holo": 0.29,
+        "avg30-holo": 0.24
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "normal": {
           "productId": 223025,
           "lowPrice": 0.01,
           "midPrice": 0.2,
           "highPrice": 19.56,
-          "marketPrice": 0.13,
-          "directLowPrice": 0.08
+          "marketPrice": 0.15,
+          "directLowPrice": 0.09
         },
         "reverse-holofoil": {
           "productId": 223025,
-          "lowPrice": 0.1,
+          "lowPrice": 0.07,
           "midPrice": 0.27,
           "highPrice": 19.56,
-          "marketPrice": 0.23,
+          "marketPrice": 0.22,
           "directLowPrice": 0.14
         }
       }
@@ -3872,40 +3872,40 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.895Z",
+        "updated": "2026-12-31T12:12:59.171Z",
         "unit": "EUR",
         "idProduct": 500025,
         "avg": 0.09,
         "low": 0.02,
-        "trend": 0.15,
-        "avg1": 0.05,
-        "avg7": 0.1,
+        "trend": 0.13,
+        "avg1": 0.04,
+        "avg7": 0.09,
         "avg30": 0.09,
         "avg-holo": 0.33,
         "low-holo": 0.08,
-        "trend-holo": 0.34,
-        "avg1-holo": 0.16,
-        "avg7-holo": 0.36,
+        "trend-holo": 0.36,
+        "avg1-holo": 0.41,
+        "avg7-holo": 0.35,
         "avg30-holo": 0.31
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "reverse-holofoil": {
           "productId": 223026,
           "lowPrice": 0.1,
-          "midPrice": 0.3,
+          "midPrice": 0.31,
           "highPrice": 14.86,
-          "marketPrice": 0.28,
+          "marketPrice": 0.29,
           "directLowPrice": null
         },
         "normal": {
           "productId": 223026,
-          "lowPrice": 0.04,
+          "lowPrice": 0.05,
           "midPrice": 0.23,
-          "highPrice": 10.41,
+          "highPrice": 10.71,
           "marketPrice": 0.22,
-          "directLowPrice": 0.1
+          "directLowPrice": 0.2
         }
       }
     }
@@ -3984,39 +3984,39 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.762Z",
+        "updated": "2027-01-01T07:00:12.372Z",
         "unit": "EUR",
         "idProduct": 500030,
         "avg": 0.06,
         "low": 0.02,
-        "trend": 0.05,
-        "avg1": 0.03,
+        "trend": 0.04,
+        "avg1": 0.06,
         "avg7": 0.05,
         "avg30": 0.06,
         "avg-holo": 0.29,
         "low-holo": 0.05,
-        "trend-holo": 0.27,
-        "avg1-holo": 0.29,
-        "avg7-holo": 0.32,
-        "avg30-holo": 0.22
+        "trend-holo": 0.28,
+        "avg1-holo": 0.2,
+        "avg7-holo": 0.34,
+        "avg30-holo": 0.24
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "normal": {
           "productId": 223027,
           "lowPrice": 0.01,
-          "midPrice": 0.2,
-          "highPrice": 10.41,
+          "midPrice": 0.21,
+          "highPrice": 10.69,
           "marketPrice": 0.21,
           "directLowPrice": 0.07
         },
         "reverse-holofoil": {
           "productId": 223027,
           "lowPrice": 0.1,
-          "midPrice": 0.27,
+          "midPrice": 0.28,
           "highPrice": 19.56,
-          "marketPrice": 0.25,
+          "marketPrice": 0.27,
           "directLowPrice": null
         }
       }
@@ -4097,7 +4097,7 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.720Z",
+        "updated": "2026-12-31T12:12:59.162Z",
         "unit": "EUR",
         "idProduct": 500035,
         "avg": 0.08,
@@ -4108,19 +4108,19 @@
         "avg30": 0.07,
         "avg-holo": 0.2,
         "low-holo": 0.02,
-        "trend-holo": 0.19,
-        "avg1-holo": 0.29,
-        "avg7-holo": 0.2,
-        "avg30-holo": 0.21
+        "trend-holo": 0.2,
+        "avg1-holo": 0.33,
+        "avg7-holo": 0.23,
+        "avg30-holo": 0.22
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "normal": {
           "productId": 223036,
           "lowPrice": 0.01,
           "midPrice": 0.2,
-          "highPrice": 10.41,
+          "highPrice": 19,
           "marketPrice": 0.2,
           "directLowPrice": 0.07
         },
@@ -4218,25 +4218,25 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.736Z",
+        "updated": "2026-12-31T12:12:59.180Z",
         "unit": "EUR",
         "idProduct": 500040,
         "avg": 0.19,
         "low": 0.02,
-        "trend": 0.23,
-        "avg1": 0.19,
-        "avg7": 0.18,
-        "avg30": 0.16,
+        "trend": 0.2,
+        "avg1": 0.08,
+        "avg7": 0.15,
+        "avg30": 0.17,
         "avg-holo": 0.4,
         "low-holo": 0.02,
-        "trend-holo": 0.42,
-        "avg1-holo": 0.6,
-        "avg7-holo": 0.48,
-        "avg30-holo": 0.33
+        "trend-holo": 0.45,
+        "avg1-holo": 0.5,
+        "avg7-holo": 0.41,
+        "avg30-holo": 0.34
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 223037,
           "lowPrice": 0.02,
@@ -4248,7 +4248,7 @@
         "reverse-holofoil": {
           "productId": 223037,
           "lowPrice": 0.1,
-          "midPrice": 0.32,
+          "midPrice": 0.33,
           "highPrice": 19.56,
           "marketPrice": 0.33,
           "directLowPrice": 0.26
@@ -4330,28 +4330,28 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.734Z",
+        "updated": "2026-12-31T12:12:59.163Z",
         "unit": "EUR",
         "idProduct": 500045,
         "avg": 0.07,
         "low": 0.02,
-        "trend": 0.07,
-        "avg1": 0.05,
-        "avg7": 0.11,
-        "avg30": 0.08,
+        "trend": 0.1,
+        "avg1": 0.22,
+        "avg7": 0.13,
+        "avg30": 0.09,
         "avg-holo": 0.34,
-        "low-holo": 0.1,
-        "trend-holo": 0.37,
-        "avg1-holo": 0.3,
-        "avg7-holo": 0.38,
-        "avg30-holo": 0.36
+        "low-holo": 0.05,
+        "trend-holo": 0.43,
+        "avg1-holo": 0.22,
+        "avg7-holo": 0.48,
+        "avg30-holo": 0.39
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "reverse-holofoil": {
           "productId": 223038,
-          "lowPrice": 0.2,
+          "lowPrice": 0.24,
           "midPrice": 0.35,
           "highPrice": 19.56,
           "marketPrice": 0.33,
@@ -4362,7 +4362,7 @@
           "lowPrice": 0.04,
           "midPrice": 0.24,
           "highPrice": 2,
-          "marketPrice": 0.22,
+          "marketPrice": 0.23,
           "directLowPrice": 0.15
         }
       }
@@ -4450,29 +4450,29 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.722Z",
+        "updated": "2027-01-01T07:00:12.397Z",
         "unit": "EUR",
         "idProduct": 500050,
         "avg": 0.06,
         "low": 0.02,
         "trend": 0.06,
-        "avg1": 0.1,
-        "avg7": 0.08,
+        "avg1": 0.06,
+        "avg7": 0.07,
         "avg30": 0.06,
         "avg-holo": 0.3,
         "low-holo": 0.04,
-        "trend-holo": 0.27,
-        "avg1-holo": 0.1,
-        "avg7-holo": 0.29,
-        "avg30-holo": 0.23
+        "trend-holo": 0.25,
+        "avg1-holo": 0.05,
+        "avg7-holo": 0.31,
+        "avg30-holo": 0.24
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "reverse-holofoil": {
           "productId": 223039,
           "lowPrice": 0.09,
-          "midPrice": 0.35,
+          "midPrice": 0.36,
           "highPrice": 2,
           "marketPrice": 0.36,
           "directLowPrice": 0.23
@@ -4570,25 +4570,25 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.912Z",
+        "updated": "2026-12-31T12:12:59.174Z",
         "unit": "EUR",
         "idProduct": 500055,
         "avg": 0.09,
         "low": 0.02,
         "trend": 0.08,
-        "avg1": 0.15,
+        "avg1": 0.1,
         "avg7": 0.09,
         "avg30": 0.08,
         "avg-holo": 0.29,
         "low-holo": 0.05,
         "trend-holo": 0.25,
-        "avg1-holo": 0.4,
+        "avg1-holo": 0.34,
         "avg7-holo": 0.29,
-        "avg30-holo": 0.27
+        "avg30-holo": 0.28
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "normal": {
           "productId": 223040,
           "lowPrice": 0.03,
@@ -4689,15 +4689,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.762Z",
+        "updated": "2026-12-31T12:12:59.155Z",
         "unit": "EUR",
         "idProduct": 500060,
         "avg": 0.04,
         "low": 0.02,
-        "trend": 0.07,
-        "avg1": 0.06,
-        "avg7": 0.06,
-        "avg30": 0.04,
+        "trend": 0.12,
+        "avg1": 0.02,
+        "avg7": 0.08,
+        "avg30": 0.05,
         "avg-holo": 0.32,
         "low-holo": 0.03,
         "trend-holo": 0.3,
@@ -4707,7 +4707,7 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "reverse-holofoil": {
           "productId": 223041,
           "lowPrice": 0.15,
@@ -4719,9 +4719,9 @@
         "normal": {
           "productId": 223041,
           "lowPrice": 0.02,
-          "midPrice": 0.2,
+          "midPrice": 0.21,
           "highPrice": 5,
-          "marketPrice": 0.2,
+          "marketPrice": 0.21,
           "directLowPrice": 0.1
         }
       }
@@ -4811,14 +4811,14 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.895Z",
+        "updated": "2026-12-31T12:12:59.174Z",
         "unit": "EUR",
         "idProduct": 500065,
         "avg": 0.2,
         "low": 0.02,
-        "trend": 0.26,
-        "avg1": 0.15,
-        "avg7": 0.3,
+        "trend": 0.25,
+        "avg1": 0.2,
+        "avg7": 0.24,
         "avg30": 0.17,
         "avg-holo": 0.32,
         "low-holo": 0.05,
@@ -4829,13 +4829,13 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "reverse-holofoil": {
           "productId": 223042,
           "lowPrice": 0.1,
-          "midPrice": 0.31,
+          "midPrice": 0.32,
           "highPrice": 2.94,
-          "marketPrice": 0.27,
+          "marketPrice": 0.28,
           "directLowPrice": 0.23
         },
         "holofoil": {
@@ -4924,31 +4924,31 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.912Z",
+        "updated": "2027-01-01T07:00:12.367Z",
         "unit": "EUR",
         "idProduct": 500070,
         "avg": 0.06,
         "low": 0.02,
         "trend": 0.07,
-        "avg1": 0.02,
-        "avg7": 0.05,
+        "avg1": 0.11,
+        "avg7": 0.07,
         "avg30": 0.06,
         "avg-holo": 0.31,
         "low-holo": 0.05,
-        "trend-holo": 0.32,
-        "avg1-holo": 0.28,
+        "trend-holo": 0.29,
+        "avg1-holo": 0.19,
         "avg7-holo": 0.3,
-        "avg30-holo": 0.25
+        "avg30-holo": 0.26
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "normal": {
           "productId": 223043,
           "lowPrice": 0.03,
-          "midPrice": 0.25,
-          "highPrice": 20,
-          "marketPrice": 0.26,
+          "midPrice": 0.24,
+          "highPrice": 19.56,
+          "marketPrice": 0.19,
           "directLowPrice": null
         },
         "reverse-holofoil": {
@@ -5044,30 +5044,30 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.902Z",
+        "updated": "2026-12-31T12:12:59.175Z",
         "unit": "EUR",
         "idProduct": 500075,
         "avg": 0.04,
         "low": 0.02,
         "trend": 0.06,
-        "avg1": 0.05,
-        "avg7": 0.04,
+        "avg1": 0.06,
+        "avg7": 0.05,
         "avg30": 0.04,
         "avg-holo": 0.38,
         "low-holo": 0.03,
-        "trend-holo": 0.36,
-        "avg1-holo": 0.03,
-        "avg7-holo": 0.37,
-        "avg30-holo": 0.24
+        "trend-holo": 0.35,
+        "avg1-holo": 0.11,
+        "avg7-holo": 0.35,
+        "avg30-holo": 0.27
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "normal": {
           "productId": 223044,
           "lowPrice": 0.02,
           "midPrice": 0.19,
-          "highPrice": 13.12,
+          "highPrice": 13.02,
           "marketPrice": 0.14,
           "directLowPrice": 0.07
         },
@@ -5077,7 +5077,7 @@
           "midPrice": 0.28,
           "highPrice": 19.56,
           "marketPrice": 0.22,
-          "directLowPrice": 0.22
+          "directLowPrice": 0.2
         }
       }
     }
@@ -5167,39 +5167,39 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.895Z",
+        "updated": "2027-01-01T07:00:12.392Z",
         "unit": "EUR",
         "idProduct": 500080,
         "avg": 0.09,
         "low": 0.02,
-        "trend": 0.11,
-        "avg1": 0.02,
-        "avg7": 0.1,
+        "trend": 0.1,
+        "avg1": 0.08,
+        "avg7": 0.09,
         "avg30": 0.07,
         "avg-holo": 0.43,
         "low-holo": 0.02,
-        "trend-holo": 0.4,
-        "avg1-holo": 0.4,
-        "avg7-holo": 0.37,
-        "avg30-holo": 0.29
+        "trend-holo": 0.38,
+        "avg1-holo": 0.18,
+        "avg7-holo": 0.33,
+        "avg30-holo": 0.3
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "reverse-holofoil": {
           "productId": 223045,
           "lowPrice": 0.07,
           "midPrice": 0.26,
           "highPrice": 19.56,
-          "marketPrice": 0.21,
+          "marketPrice": 0.22,
           "directLowPrice": 0.17
         },
         "normal": {
           "productId": 223045,
           "lowPrice": 0.02,
           "midPrice": 0.2,
-          "highPrice": 1.72,
-          "marketPrice": 0.13,
+          "highPrice": 19,
+          "marketPrice": 0.12,
           "directLowPrice": 0.05
         }
       }
@@ -5286,25 +5286,25 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.754Z",
+        "updated": "2027-01-01T07:00:12.397Z",
         "unit": "EUR",
         "idProduct": 500085,
         "avg": 0.05,
         "low": 0.02,
-        "trend": 0.05,
-        "avg1": 0.1,
-        "avg7": 0.04,
-        "avg30": 0.04,
+        "trend": 0.07,
+        "avg1": 0.14,
+        "avg7": 0.07,
+        "avg30": 0.05,
         "avg-holo": 0.46,
         "low-holo": 0.02,
-        "trend-holo": 0.51,
-        "avg1-holo": 0.2,
-        "avg7-holo": 0.5,
+        "trend-holo": 0.5,
+        "avg1-holo": 0.56,
+        "avg7-holo": 0.49,
         "avg30-holo": 0.27
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "normal": {
           "productId": 223046,
           "lowPrice": 0.01,
@@ -5318,7 +5318,7 @@
           "lowPrice": 0.1,
           "midPrice": 0.25,
           "highPrice": 19.56,
-          "marketPrice": 0.24,
+          "marketPrice": 0.23,
           "directLowPrice": 0.12
         }
       }
@@ -5409,14 +5409,14 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.902Z",
+        "updated": "2026-12-31T12:12:59.155Z",
         "unit": "EUR",
         "idProduct": 500090,
         "avg": 1.2,
         "low": 0.3,
-        "trend": 1.65,
-        "avg1": 3,
-        "avg7": 1.49,
+        "trend": 1.57,
+        "avg1": 1,
+        "avg7": 1.54,
         "avg30": 1.16,
         "avg-holo": null,
         "low-holo": null,
@@ -5427,14 +5427,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 223047,
           "lowPrice": 0.5,
-          "midPrice": 0.98,
-          "highPrice": 5.5,
-          "marketPrice": 0.83,
-          "directLowPrice": 0.89
+          "midPrice": 0.96,
+          "highPrice": 9.99,
+          "marketPrice": 0.8,
+          "directLowPrice": 0.88
         }
       }
     }
@@ -5518,15 +5518,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.722Z",
+        "updated": "2027-01-01T07:00:12.384Z",
         "unit": "EUR",
         "idProduct": 500095,
         "avg": 0.05,
         "low": 0.02,
-        "trend": 0.08,
-        "avg1": 0.07,
-        "avg7": 0.1,
-        "avg30": 0.06,
+        "trend": 0.07,
+        "avg1": 0.09,
+        "avg7": 0.12,
+        "avg30": 0.07,
         "avg-holo": 0.24,
         "low-holo": 0.04,
         "trend-holo": 0.26,
@@ -5536,21 +5536,21 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "normal": {
           "productId": 223048,
           "lowPrice": 0.02,
           "midPrice": 0.2,
           "highPrice": 19.56,
-          "marketPrice": 0.14,
-          "directLowPrice": 0.09
+          "marketPrice": 0.17,
+          "directLowPrice": 0.1
         },
         "reverse-holofoil": {
           "productId": 223048,
           "lowPrice": 0.07,
           "midPrice": 0.34,
-          "highPrice": 16.21,
-          "marketPrice": 0.32,
+          "highPrice": 16.09,
+          "marketPrice": 0.33,
           "directLowPrice": 0.25
         }
       }
@@ -5643,31 +5643,31 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.762Z",
+        "updated": "2027-01-01T07:00:12.527Z",
         "unit": "EUR",
         "idProduct": 500100,
         "avg": 0.26,
         "low": 0.02,
-        "trend": 0.42,
-        "avg1": 0.49,
-        "avg7": 0.38,
-        "avg30": 0.26,
+        "trend": 0.37,
+        "avg1": 0.18,
+        "avg7": 0.37,
+        "avg30": 0.27,
         "avg-holo": 0.41,
         "low-holo": 0.02,
-        "trend-holo": 0.56,
-        "avg1-holo": 0.95,
-        "avg7-holo": 0.51,
-        "avg30-holo": 0.37
+        "trend-holo": 0.53,
+        "avg1-holo": 0.45,
+        "avg7-holo": 0.45,
+        "avg30-holo": 0.38
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "reverse-holofoil": {
           "productId": 223049,
           "lowPrice": 0.15,
-          "midPrice": 0.34,
+          "midPrice": 0.32,
           "highPrice": 13.66,
-          "marketPrice": 0.31,
+          "marketPrice": 0.28,
           "directLowPrice": null
         },
         "holofoil": {
@@ -5675,7 +5675,7 @@
           "lowPrice": 0.05,
           "midPrice": 0.3,
           "highPrice": 5,
-          "marketPrice": 0.27,
+          "marketPrice": 0.24,
           "directLowPrice": 0.2
         }
       }
@@ -5732,31 +5732,31 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.902Z",
+        "updated": "2026-12-31T12:12:59.155Z",
         "unit": "EUR",
         "idProduct": 500105,
         "avg": 0.05,
         "low": 0.02,
-        "trend": 0.05,
+        "trend": 0.06,
         "avg1": 0.02,
-        "avg7": 0.06,
+        "avg7": 0.07,
         "avg30": 0.06,
         "avg-holo": 0.23,
         "low-holo": 0.05,
         "trend-holo": 0.21,
-        "avg1-holo": 0.3,
+        "avg1-holo": 0.16,
         "avg7-holo": 0.26,
-        "avg30-holo": 0.23
+        "avg30-holo": 0.22
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "normal": {
           "productId": 223050,
           "lowPrice": 0.02,
           "midPrice": 0.2,
-          "highPrice": 1.72,
-          "marketPrice": 0.2,
+          "highPrice": 1.7,
+          "marketPrice": 0.19,
           "directLowPrice": 0.05
         },
         "reverse-holofoil": {
@@ -5764,7 +5764,7 @@
           "lowPrice": 0.04,
           "midPrice": 0.3,
           "highPrice": 19.56,
-          "marketPrice": 0.29,
+          "marketPrice": 0.28,
           "directLowPrice": null
         }
       }
@@ -5821,31 +5821,31 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.762Z",
+        "updated": "2027-01-01T07:00:12.527Z",
         "unit": "EUR",
         "idProduct": 500110,
         "avg": 0.06,
         "low": 0.02,
         "trend": 0.06,
-        "avg1": 0.03,
+        "avg1": 0.02,
         "avg7": 0.04,
         "avg30": 0.04,
         "avg-holo": 0.17,
         "low-holo": 0.02,
         "trend-holo": 0.18,
-        "avg1-holo": 0.1,
+        "avg1-holo": 0.18,
         "avg7-holo": 0.2,
         "avg30-holo": 0.19
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "normal": {
           "productId": 223051,
           "lowPrice": 0.01,
-          "midPrice": 0.19,
+          "midPrice": 0.18,
           "highPrice": 5,
-          "marketPrice": 0.12,
+          "marketPrice": 0.13,
           "directLowPrice": 0.02
         },
         "reverse-holofoil": {
@@ -5910,31 +5910,31 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.952Z",
+        "updated": "2027-01-01T07:00:12.527Z",
         "unit": "EUR",
         "idProduct": 500115,
         "avg": 0.12,
         "low": 0.02,
-        "trend": 0.11,
-        "avg1": 0.15,
-        "avg7": 0.11,
+        "trend": 0.1,
+        "avg1": 0.03,
+        "avg7": 0.09,
         "avg30": 0.08,
         "avg-holo": 0.27,
         "low-holo": 0.06,
-        "trend-holo": 0.18,
-        "avg1-holo": 0.05,
+        "trend-holo": 0.2,
+        "avg1-holo": 0.15,
         "avg7-holo": 0.3,
-        "avg30-holo": 0.21
+        "avg30-holo": 0.2
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "reverse-holofoil": {
           "productId": 223052,
           "lowPrice": 0.1,
           "midPrice": 0.26,
           "highPrice": 19.56,
-          "marketPrice": 0.26,
+          "marketPrice": 0.27,
           "directLowPrice": null
         },
         "normal": {
@@ -5999,25 +5999,25 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.720Z",
+        "updated": "2026-12-31T12:12:59.174Z",
         "unit": "EUR",
         "idProduct": 500120,
         "avg": 0.08,
         "low": 0.02,
-        "trend": 0.11,
-        "avg1": 0.03,
-        "avg7": 0.12,
+        "trend": 0.09,
+        "avg1": 0.02,
+        "avg7": 0.11,
         "avg30": 0.07,
         "avg-holo": 0.27,
         "low-holo": 0.03,
-        "trend-holo": 0.22,
+        "trend-holo": 0.25,
         "avg1-holo": 0.25,
-        "avg7-holo": 0.28,
-        "avg30-holo": 0.21
+        "avg7-holo": 0.3,
+        "avg30-holo": 0.22
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "normal": {
           "productId": 223053,
           "lowPrice": 0.01,
@@ -6028,11 +6028,11 @@
         },
         "reverse-holofoil": {
           "productId": 223053,
-          "lowPrice": 0.05,
+          "lowPrice": 0.08,
           "midPrice": 0.28,
           "highPrice": 19.56,
-          "marketPrice": 0.26,
-          "directLowPrice": 0.2
+          "marketPrice": 0.27,
+          "directLowPrice": 0.22
         }
       }
     }
@@ -6088,7 +6088,7 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.902Z",
+        "updated": "2026-12-31T12:12:59.155Z",
         "unit": "EUR",
         "idProduct": 500125,
         "avg": 0.06,
@@ -6100,26 +6100,26 @@
         "avg-holo": 0.31,
         "low-holo": 0.03,
         "trend-holo": 0.26,
-        "avg1-holo": 0.05,
+        "avg1-holo": 0.32,
         "avg7-holo": 0.27,
         "avg30-holo": 0.27
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "normal": {
           "productId": 223054,
           "lowPrice": 0.02,
           "midPrice": 0.2,
           "highPrice": 9.75,
-          "marketPrice": 0.19,
+          "marketPrice": 0.18,
           "directLowPrice": 0.02
         },
         "reverse-holofoil": {
           "productId": 223054,
           "lowPrice": 0.05,
           "midPrice": 0.27,
-          "highPrice": 10.71,
+          "highPrice": 10.79,
           "marketPrice": 0.27,
           "directLowPrice": null
         }
@@ -6177,29 +6177,29 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.902Z",
+        "updated": "2027-01-01T07:00:12.367Z",
         "unit": "EUR",
         "idProduct": 500130,
         "avg": 0.05,
         "low": 0.02,
-        "trend": 0.02,
-        "avg1": 0.05,
-        "avg7": 0.05,
-        "avg30": 0.05,
+        "trend": 0.08,
+        "avg1": 0.02,
+        "avg7": 0.06,
+        "avg30": 0.04,
         "avg-holo": 0.23,
         "low-holo": 0.02,
         "trend-holo": 0.19,
-        "avg1-holo": 0.25,
-        "avg7-holo": 0.25,
+        "avg1-holo": 0.06,
+        "avg7-holo": 0.23,
         "avg30-holo": 0.2
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "normal": {
           "productId": 223055,
           "lowPrice": 0.03,
-          "midPrice": 0.2,
+          "midPrice": 0.19,
           "highPrice": 19.56,
           "marketPrice": 0.13,
           "directLowPrice": 0.05
@@ -6266,40 +6266,40 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.902Z",
+        "updated": "2027-01-01T07:00:12.527Z",
         "unit": "EUR",
         "idProduct": 500135,
         "avg": 0.2,
         "low": 0.02,
-        "trend": 0.21,
-        "avg1": 0.3,
-        "avg7": 0.22,
-        "avg30": 0.24,
+        "trend": 0.23,
+        "avg1": 0.5,
+        "avg7": 0.32,
+        "avg30": 0.27,
         "avg-holo": 0.36,
         "low-holo": 0.03,
-        "trend-holo": 0.37,
-        "avg1-holo": 0.44,
+        "trend-holo": 0.38,
+        "avg1-holo": 0.25,
         "avg7-holo": 0.43,
         "avg30-holo": 0.37
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "holofoil": {
           "productId": 223056,
           "lowPrice": 0.1,
           "midPrice": 0.36,
           "highPrice": 11.76,
           "marketPrice": 0.36,
-          "directLowPrice": null
+          "directLowPrice": 0.28
         },
         "reverse-holofoil": {
           "productId": 223056,
           "lowPrice": 0.15,
-          "midPrice": 0.43,
+          "midPrice": 0.41,
           "highPrice": 999.99,
-          "marketPrice": 0.43,
-          "directLowPrice": 0.41
+          "marketPrice": 0.36,
+          "directLowPrice": 0.42
         }
       }
     }
@@ -6355,31 +6355,31 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.722Z",
+        "updated": "2026-12-31T12:12:59.174Z",
         "unit": "EUR",
         "idProduct": 500140,
         "avg": 0.06,
         "low": 0.02,
-        "trend": 0.12,
-        "avg1": 0.1,
-        "avg7": 0.07,
+        "trend": 0.11,
+        "avg1": 0.02,
+        "avg7": 0.1,
         "avg30": 0.05,
         "avg-holo": 0.18,
         "low-holo": 0.02,
         "trend-holo": 0.15,
-        "avg1-holo": 0.1,
-        "avg7-holo": 0.16,
+        "avg1-holo": 0.06,
+        "avg7-holo": 0.15,
         "avg30-holo": 0.19
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "reverse-holofoil": {
           "productId": 223057,
           "lowPrice": 0.05,
           "midPrice": 0.25,
           "highPrice": 2.31,
-          "marketPrice": 0.22,
+          "marketPrice": 0.21,
           "directLowPrice": 0.14
         },
         "normal": {
@@ -6444,38 +6444,38 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.727Z",
+        "updated": "2026-12-31T12:12:59.155Z",
         "unit": "EUR",
         "idProduct": 500145,
         "avg": 0.07,
         "low": 0.02,
-        "trend": 0.07,
-        "avg1": 0.1,
+        "trend": 0.06,
+        "avg1": 0.02,
         "avg7": 0.08,
         "avg30": 0.08,
         "avg-holo": 0.27,
         "low-holo": 0.05,
-        "trend-holo": 0.2,
-        "avg1-holo": 0.5,
-        "avg7-holo": 0.3,
+        "trend-holo": 0.18,
+        "avg1-holo": 0.06,
+        "avg7-holo": 0.29,
         "avg30-holo": 0.24
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "normal": {
           "productId": 223058,
           "lowPrice": 0.04,
-          "midPrice": 0.23,
+          "midPrice": 0.24,
           "highPrice": 13.66,
-          "marketPrice": 0.21,
+          "marketPrice": 0.23,
           "directLowPrice": 0.1
         },
         "reverse-holofoil": {
           "productId": 223058,
           "lowPrice": 0.14,
           "midPrice": 0.33,
-          "highPrice": 11.16,
+          "highPrice": 11.06,
           "marketPrice": 0.33,
           "directLowPrice": 0.22
         }
@@ -6532,21 +6532,21 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.727Z",
+        "updated": "2027-01-01T07:00:12.392Z",
         "unit": "EUR",
         "idProduct": 500150,
         "avg": 0.08,
         "low": 0.02,
-        "trend": 0.07,
-        "avg1": 0.02,
-        "avg7": 0.07,
+        "trend": 0.06,
+        "avg1": 0.04,
+        "avg7": 0.05,
         "avg30": 0.04,
         "avg-holo": 0.27,
         "low-holo": 0.03,
-        "trend-holo": 0.23,
-        "avg1-holo": 0.05,
-        "avg7-holo": 0.23,
-        "avg30-holo": 0.18
+        "trend-holo": 0.25,
+        "avg1-holo": 0.27,
+        "avg7-holo": 0.25,
+        "avg30-holo": 0.19
       },
       "tcgplayer": null
     }
@@ -6601,21 +6601,21 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.902Z",
+        "updated": "2027-01-01T07:00:12.392Z",
         "unit": "EUR",
         "idProduct": 500155,
         "avg": 0.13,
         "low": 0.02,
-        "trend": 0.09,
+        "trend": 0.08,
         "avg1": 0.1,
         "avg7": 0.06,
         "avg30": 0.08,
         "avg-holo": 0.24,
         "low-holo": 0.02,
-        "trend-holo": 0.25,
-        "avg1-holo": 0.28,
-        "avg7-holo": 0.24,
-        "avg30-holo": 0.22
+        "trend-holo": 0.23,
+        "avg1-holo": 0.19,
+        "avg7-holo": 0.2,
+        "avg30-holo": 0.21
       },
       "tcgplayer": null
     }
@@ -6671,31 +6671,31 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.902Z",
+        "updated": "2026-12-31T12:12:59.170Z",
         "unit": "EUR",
         "idProduct": 500160,
         "avg": 0.09,
         "low": 0.02,
-        "trend": 0.08,
+        "trend": 0.07,
         "avg1": 0.02,
-        "avg7": 0.05,
+        "avg7": 0.03,
         "avg30": 0.07,
         "avg-holo": 0.21,
-        "low-holo": 0.02,
-        "trend-holo": 0.19,
-        "avg1-holo": 0.22,
-        "avg7-holo": 0.19,
-        "avg30-holo": 0.16
+        "low-holo": 0.05,
+        "trend-holo": 0.17,
+        "avg1-holo": 0.14,
+        "avg7-holo": 0.21,
+        "avg30-holo": 0.17
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "reverse-holofoil": {
           "productId": 223061,
           "lowPrice": 0.06,
           "midPrice": 0.25,
           "highPrice": 2.31,
-          "marketPrice": 0.23,
+          "marketPrice": 0.22,
           "directLowPrice": 0.19
         },
         "normal": {
@@ -6813,37 +6813,37 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.902Z",
+        "updated": "2027-01-01T07:00:12.527Z",
         "unit": "EUR",
         "idProduct": 500170,
         "avg": 0.06,
         "low": 0.02,
-        "trend": 0.06,
+        "trend": 0.08,
         "avg1": 0.1,
         "avg7": 0.05,
         "avg30": 0.06,
         "avg-holo": 0.23,
         "low-holo": 0.02,
-        "trend-holo": 0.26,
-        "avg1-holo": 0.33,
-        "avg7-holo": 0.24,
+        "trend-holo": 0.28,
+        "avg1-holo": 0.25,
+        "avg7-holo": 0.23,
         "avg30-holo": 0.22
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "normal": {
           "productId": 223063,
           "lowPrice": 0.02,
           "midPrice": 0.2,
           "highPrice": 5,
-          "marketPrice": 0.16,
+          "marketPrice": 0.17,
           "directLowPrice": 0.02
         },
         "reverse-holofoil": {
           "productId": 223063,
           "lowPrice": 0.04,
-          "midPrice": 0.32,
+          "midPrice": 0.33,
           "highPrice": 17.29,
           "marketPrice": 0.33,
           "directLowPrice": null
@@ -6905,25 +6905,25 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.727Z",
+        "updated": "2026-12-31T12:12:59.170Z",
         "unit": "EUR",
         "idProduct": 500175,
         "avg": 0.07,
         "low": 0.02,
-        "trend": 0.09,
-        "avg1": 0.02,
-        "avg7": 0.05,
-        "avg30": 0.06,
+        "trend": 0.18,
+        "avg1": 0.7,
+        "avg7": 0.13,
+        "avg30": 0.07,
         "avg-holo": 0.32,
-        "low-holo": 0.02,
-        "trend-holo": 0.37,
-        "avg1-holo": 0.19,
+        "low-holo": 0.03,
+        "trend-holo": 0.35,
+        "avg1-holo": 0.24,
         "avg7-holo": 0.31,
         "avg30-holo": 0.3
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "normal": {
           "productId": 223064,
           "lowPrice": 0.01,
@@ -6994,25 +6994,25 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.902Z",
+        "updated": "2026-12-31T12:12:59.170Z",
         "unit": "EUR",
         "idProduct": 500180,
         "avg": 0.06,
         "low": 0.02,
-        "trend": 0.08,
-        "avg1": 0.02,
+        "trend": 0.09,
+        "avg1": 0.07,
         "avg7": 0.08,
         "avg30": 0.07,
         "avg-holo": 0.27,
-        "low-holo": 0.02,
-        "trend-holo": 0.29,
-        "avg1-holo": 0.2,
-        "avg7-holo": 0.27,
+        "low-holo": 0.03,
+        "trend-holo": 0.28,
+        "avg1-holo": 0.14,
+        "avg7-holo": 0.22,
         "avg30-holo": 0.24
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "normal": {
           "productId": 223065,
           "lowPrice": 0.03,
@@ -7024,9 +7024,9 @@
         "reverse-holofoil": {
           "productId": 223065,
           "lowPrice": 0.1,
-          "midPrice": 0.27,
+          "midPrice": 0.28,
           "highPrice": 19.56,
-          "marketPrice": 0.17,
+          "marketPrice": 0.18,
           "directLowPrice": null
         }
       }
@@ -7083,25 +7083,25 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.914Z",
+        "updated": "2027-01-01T07:00:12.527Z",
         "unit": "EUR",
         "idProduct": 500185,
         "avg": 0.06,
         "low": 0.02,
-        "trend": 0.07,
-        "avg1": 0.1,
-        "avg7": 0.07,
+        "trend": 0.06,
+        "avg1": 0.02,
+        "avg7": 0.06,
         "avg30": 0.05,
         "avg-holo": 0.27,
         "low-holo": 0.02,
-        "trend-holo": 0.23,
-        "avg1-holo": 0.05,
-        "avg7-holo": 0.26,
+        "trend-holo": 0.25,
+        "avg1-holo": 0.32,
+        "avg7-holo": 0.28,
         "avg30-holo": 0.23
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "reverse-holofoil": {
           "productId": 223066,
           "lowPrice": 0.05,
@@ -7114,7 +7114,7 @@
           "productId": 223066,
           "lowPrice": 0.01,
           "midPrice": 0.2,
-          "highPrice": 10.41,
+          "highPrice": 10.69,
           "marketPrice": 0.12,
           "directLowPrice": 0.03
         }
@@ -7172,25 +7172,25 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.762Z",
+        "updated": "2026-12-31T12:12:59.155Z",
         "unit": "EUR",
         "idProduct": 500190,
         "avg": 0.06,
         "low": 0.02,
         "trend": 0.07,
-        "avg1": 0.05,
+        "avg1": 0.07,
         "avg7": 0.06,
-        "avg30": 0.04,
+        "avg30": 0.05,
         "avg-holo": 0.24,
         "low-holo": 0.03,
-        "trend-holo": 0.18,
-        "avg1-holo": 0.02,
+        "trend-holo": 0.19,
+        "avg1-holo": 0.19,
         "avg7-holo": 0.23,
-        "avg30-holo": 0.2
+        "avg30-holo": 0.19
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "reverse-holofoil": {
           "productId": 223067,
           "lowPrice": 0.04,
@@ -7261,25 +7261,25 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.727Z",
+        "updated": "2026-12-31T12:12:59.155Z",
         "unit": "EUR",
         "idProduct": 500195,
         "avg": 0.06,
         "low": 0.02,
         "trend": 0.11,
-        "avg1": 0.05,
+        "avg1": 0.1,
         "avg7": 0.11,
         "avg30": 0.06,
         "avg-holo": 0.27,
         "low-holo": 0.02,
         "trend-holo": 0.21,
-        "avg1-holo": 0.31,
-        "avg7-holo": 0.27,
-        "avg30-holo": 0.28
+        "avg1-holo": 0.18,
+        "avg7-holo": 0.29,
+        "avg30-holo": 0.29
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "normal": {
           "productId": 223939,
           "lowPrice": 0.05,
@@ -7378,15 +7378,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.895Z",
+        "updated": "2027-01-01T07:00:12.527Z",
         "unit": "EUR",
         "idProduct": 500200,
         "avg": 3.18,
         "low": 0.45,
-        "trend": 1.96,
-        "avg1": 1,
-        "avg7": 1.71,
-        "avg30": 1.61,
+        "trend": 2.04,
+        "avg1": 2,
+        "avg7": 1.58,
+        "avg30": 1.6,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 2.36,
@@ -7396,14 +7396,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "holofoil": {
           "productId": 223068,
           "lowPrice": 0.35,
-          "midPrice": 1.48,
+          "midPrice": 1.45,
           "highPrice": 16.2,
-          "marketPrice": 1.24,
-          "directLowPrice": 1.35
+          "marketPrice": 1.14,
+          "directLowPrice": 1.56
         }
       }
     }
@@ -7487,15 +7487,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.727Z",
+        "updated": "2026-12-31T12:12:59.174Z",
         "unit": "EUR",
         "idProduct": 500205,
         "avg": 3.53,
         "low": 1,
-        "trend": 3.38,
-        "avg1": 3.76,
-        "avg7": 3.41,
-        "avg30": 3.69,
+        "trend": 3.85,
+        "avg1": 4.71,
+        "avg7": 3.77,
+        "avg30": 3.47,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 3.13,
@@ -7505,14 +7505,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 223069,
           "lowPrice": 3,
-          "midPrice": 4.48,
-          "highPrice": 20,
-          "marketPrice": 3.75,
-          "directLowPrice": 4.16
+          "midPrice": 4.49,
+          "highPrice": 29.99,
+          "marketPrice": 3.78,
+          "directLowPrice": null
         }
       }
     }
@@ -7601,15 +7601,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.727Z",
+        "updated": "2026-12-31T12:12:59.170Z",
         "unit": "EUR",
         "idProduct": 500210,
         "avg": 2.16,
-        "low": 0.83,
+        "low": 0.9,
         "trend": 2.35,
-        "avg1": 2.9,
-        "avg7": 2.47,
-        "avg30": 2.14,
+        "avg1": 1.96,
+        "avg7": 2.41,
+        "avg30": 2.19,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 2.1,
@@ -7619,14 +7619,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 223070,
           "lowPrice": 1.29,
           "midPrice": 1.99,
           "highPrice": 20,
           "marketPrice": 1.84,
-          "directLowPrice": 1.99
+          "directLowPrice": 2.09
         }
       }
     }
@@ -7711,15 +7711,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.722Z",
+        "updated": "2027-01-01T07:00:12.527Z",
         "unit": "EUR",
         "idProduct": 500215,
         "avg": 1.56,
-        "low": 0.26,
-        "trend": 1.82,
-        "avg1": 2.25,
-        "avg7": 1.69,
-        "avg30": 1.53,
+        "low": 0.35,
+        "trend": 1.85,
+        "avg1": 1.35,
+        "avg7": 1.66,
+        "avg30": 1.54,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 2.17,
@@ -7729,13 +7729,13 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "holofoil": {
           "productId": 223071,
-          "lowPrice": 0.95,
-          "midPrice": 1.49,
+          "lowPrice": 0.94,
+          "midPrice": 1.5,
           "highPrice": 96.95,
-          "marketPrice": 1.19,
+          "marketPrice": 1.33,
           "directLowPrice": 1.36
         }
       }
@@ -7787,15 +7787,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.902Z",
+        "updated": "2027-01-01T07:00:12.392Z",
         "unit": "EUR",
         "idProduct": 500220,
         "avg": 2.3,
         "low": 0.5,
-        "trend": 2.78,
-        "avg1": 1.72,
-        "avg7": 2.76,
-        "avg30": 2.06,
+        "trend": 2.74,
+        "avg1": 2.2,
+        "avg7": 2.06,
+        "avg30": 2.07,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 2.98,
@@ -7805,14 +7805,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "holofoil": {
           "productId": 223072,
-          "lowPrice": 0.95,
+          "lowPrice": 0.87,
           "midPrice": 1.5,
           "highPrice": 80,
           "marketPrice": 1.24,
-          "directLowPrice": 1.33
+          "directLowPrice": 1.43
         }
       }
     }
@@ -7899,15 +7899,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.727Z",
+        "updated": "2026-12-31T12:12:59.162Z",
         "unit": "EUR",
         "idProduct": 500225,
         "avg": 173.43,
         "low": 87,
-        "trend": 179.7,
-        "avg1": 175,
-        "avg7": 160.11,
-        "avg30": 175.81,
+        "trend": 171.51,
+        "avg1": 145,
+        "avg7": 150.1,
+        "avg30": 175.78,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 271.61,
@@ -7917,14 +7917,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 223073,
           "lowPrice": 149.99,
-          "midPrice": 196,
-          "highPrice": 1272.86,
-          "marketPrice": 159.86,
-          "directLowPrice": 161.51
+          "midPrice": 197.01,
+          "highPrice": 1304.07,
+          "marketPrice": 159.77,
+          "directLowPrice": 161.5
         }
       }
     }
@@ -8007,15 +8007,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.736Z",
+        "updated": "2026-12-31T12:12:59.155Z",
         "unit": "EUR",
         "idProduct": 500230,
         "avg": 11.42,
         "low": 3,
-        "trend": 9.24,
-        "avg1": 6.98,
-        "avg7": 7.5,
-        "avg30": 7.56,
+        "trend": 8.92,
+        "avg1": 5.2,
+        "avg7": 7.27,
+        "avg30": 7.47,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 17.04,
@@ -8025,13 +8025,13 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 223074,
-          "lowPrice": 4.39,
-          "midPrice": 6.99,
+          "lowPrice": 4.37,
+          "midPrice": 6.97,
           "highPrice": 22.79,
-          "marketPrice": 5.96,
+          "marketPrice": 5.74,
           "directLowPrice": 6.18
         }
       }
@@ -8108,15 +8108,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.734Z",
+        "updated": "2027-01-01T07:00:12.397Z",
         "unit": "EUR",
         "idProduct": 500235,
         "avg": 26,
         "low": 5.5,
-        "trend": 24.63,
-        "avg1": 17.85,
-        "avg7": 24.47,
-        "avg30": 18.32,
+        "trend": 21.53,
+        "avg1": 10,
+        "avg7": 14.91,
+        "avg30": 18.38,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 19.77,
@@ -8126,14 +8126,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "holofoil": {
           "productId": 223075,
           "lowPrice": 12.79,
-          "midPrice": 19.1,
+          "midPrice": 19.2,
           "highPrice": 150.59,
-          "marketPrice": 18.5,
-          "directLowPrice": 25.12
+          "marketPrice": 18.58,
+          "directLowPrice": 20.45
         }
       }
     }
@@ -8184,15 +8184,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.912Z",
+        "updated": "2026-12-31T12:12:59.155Z",
         "unit": "EUR",
         "idProduct": 500240,
         "avg": 3.51,
-        "low": 1.92,
-        "trend": 4.08,
-        "avg1": 3.88,
-        "avg7": 4.26,
-        "avg30": 3.86,
+        "low": 1.91,
+        "trend": 4.59,
+        "avg1": 7.5,
+        "avg7": 4.9,
+        "avg30": 3.96,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 12.61,
@@ -8202,14 +8202,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 223076,
           "lowPrice": 2.5,
-          "midPrice": 3.4,
-          "highPrice": 25.99,
-          "marketPrice": 3.01,
-          "directLowPrice": 2.75
+          "midPrice": 3.46,
+          "highPrice": 20,
+          "marketPrice": 2.94,
+          "directLowPrice": 2.67
         }
       }
     }
@@ -8260,7 +8260,7 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T12:25:04.895Z",
+        "updated": "2026-12-31T12:12:59.155Z",
         "unit": "EUR",
         "idProduct": 500245,
         "avg": 4.91,
@@ -8278,14 +8278,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T12:25:20.351Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 223077,
-          "lowPrice": 2.61,
-          "midPrice": 4.14,
+          "lowPrice": 2.59,
+          "midPrice": 4.09,
           "highPrice": 96.92,
           "marketPrice": 3.43,
-          "directLowPrice": 4.33
+          "directLowPrice": 3.45
         }
       }
     }
@@ -8372,15 +8372,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.727Z",
+        "updated": "2026-12-31T12:12:59.174Z",
         "unit": "EUR",
         "idProduct": 500250,
         "avg": 253.23,
-        "low": 70,
-        "trend": 238.44,
-        "avg1": 395,
-        "avg7": 244.99,
-        "avg30": 230.62,
+        "low": 50,
+        "trend": 238.46,
+        "avg1": 188.9,
+        "avg7": 247.35,
+        "avg30": 225.19,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 313.39,
@@ -8390,14 +8390,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2026-12-31T12:13:11.366Z",
         "holofoil": {
           "productId": 223078,
-          "lowPrice": 190,
-          "midPrice": 240.63,
+          "lowPrice": 207.69,
+          "midPrice": 242.99,
           "highPrice": 2000,
-          "marketPrice": 218.75,
-          "directLowPrice": 228.99
+          "marketPrice": 219.03,
+          "directLowPrice": 219
         }
       }
     }
@@ -8448,15 +8448,15 @@
     },
     "pricing": {
       "cardmarket": {
-        "updated": "2026-12-28T14:33:53.727Z",
+        "updated": "2027-01-01T07:00:12.372Z",
         "unit": "EUR",
         "idProduct": 500255,
         "avg": 2.48,
-        "low": 0.95,
-        "trend": 2.43,
-        "avg1": 2.99,
-        "avg7": 2.45,
-        "avg30": 2.56,
+        "low": 0.97,
+        "trend": 2.42,
+        "avg1": 2.47,
+        "avg7": 2.47,
+        "avg30": 2.52,
         "avg-holo": null,
         "low-holo": null,
         "trend-holo": 5.44,
@@ -8466,14 +8466,14 @@
       },
       "tcgplayer": {
         "unit": "USD",
-        "updated": "2026-12-28T14:34:05.804Z",
+        "updated": "2027-01-01T07:00:30.124Z",
         "holofoil": {
           "productId": 223079,
           "lowPrice": 1,
-          "midPrice": 1.83,
+          "midPrice": 1.86,
           "highPrice": 20,
-          "marketPrice": 1.52,
-          "directLowPrice": 1.86
+          "marketPrice": 1.56,
+          "directLowPrice": 2.11
         }
       }
     }

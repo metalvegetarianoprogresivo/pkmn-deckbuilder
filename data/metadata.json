@@ -1,11 +1,14 @@
 {
-  "lastUpdated": "2026-12-29T07:49:35.181Z",
+  "lastUpdated": "2027-01-01T07:50:57.608Z",
   "lang": "es",
   "source": "https://api.tcgdex.net/v2",
-  "buildDurationMin": 79.7,
+  "buildDurationMin": 80.1,
   "totalSets": 160,
-  "totalCards": 17110,
+  "totalCards": 17109,
   "standardLegalCards": 3545,
-  "expandedLegalCards": 14301,
-  "errors": 0
+  "expandedLegalCards": 14300,
+  "errors": 1,
+  "errorDetails": [
+    "sv02-235: HTTP 502: Bad Gateway"
+  ]
 }
